@@ -4,7 +4,7 @@ _This project is a fork of Rainloop and aims to apply hardening, modernization a
 
 ## Installation
 
-For a detailed overview on installing Rainloop-djmaze, please see the installation instructions.
+For a detailed overview on installing Rainloop-djmaze, please see the [installation instructions](https://github.com/the-djmaze/rainloop-webmail/wiki/Installation-instructions).
 
 ## Changes
 
