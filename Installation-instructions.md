@@ -1,3 +1,11 @@
+# Installation
+
+This article helps with the setup of Rainloop, it assumes a server that runs without a control panel (like cPanel, Plesk, DirectAdmin, etc). Instructions for servers with a control panel will follow.
+
+## Security considerations
+
+Best practice would be to install webmail on a seperate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this Rainloop fork, PHP doesn't have a perfect track record. Thus, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, it increases the scalability and stability.
+
 ## Requirements
 
 Rainloop-djmaze requires PHP 7.3 (or a newer version) with the following extensions:
