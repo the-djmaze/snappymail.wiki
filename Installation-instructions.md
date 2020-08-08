@@ -12,6 +12,7 @@ Rainloop-djmaze requires PHP 7.3 (or a newer version) with the following extensi
 * cURL
 * mbstring
 * Zlib
+
 Optional extensions:
 * exif
 * gd
