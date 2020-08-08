@@ -18,9 +18,12 @@ Optional extensions:
 * gd
 * iconv
 * openssl
+* PDO (MySQL/PostgreSQL/SQLite) (for contacts)
 * uuid (PECL)
 * xxtea (PECL)
 * yaml (PECL)
+
+Supported Browsers: Google Chrome 68+, Firefox 56+, Safari 12+, Edge 44+
 
 ## General instructions
 
