@@ -161,6 +161,45 @@ Listen 2096
 				SSILegacyExprParser On
 			</Directory>
 		</IfModule>
+
+		<IfModule mod_expires.c>
+			ExpiresActive On
+			ExpiresByType text/css A15768000
+			ExpiresByType text/html A15768000
+			ExpiresByType application/javascript A15768000
+			ExpiresByType image/gif A15768000
+			ExpiresByType image/jpeg A15768000
+			ExpiresByType image/png A15768000
+			ExpiresByType image/svg+xml A15768000
+			ExpiresByType image/webp A15768000
+			ExpiresByType image/vnd.microsoft.icon A15768000
+			ExpiresByType font/woff A15768000
+		</IfModule>
+
+		<IfModule mod_deflate.c>
+			<IfModule mod_headers.c>
+				# Serve gzip compressed CSS and JS files if they exist
+				# and the client accepts gzip.
+				RewriteCond "%{HTTP:Accept-encoding}" "gzip"
+				RewriteCond "%{REQUEST_FILENAME}\.gz" -s
+				RewriteRule "^(.*)\.(css|js)"         "$1\.$2\.gz" [QSA]
+
+				# Serve correct content types, and prevent mod_deflate double gzip.
+				RewriteRule "\.css\.gz$" "-" [T=text/css,E=no-gzip:1]
+				RewriteRule "\.js\.gz$"  "-" [T=text/javascript,E=no-gzip:1]
+
+				<FilesMatch "(\.js\.gz|\.css\.gz)$">
+					# Serve correct encoding type.
+					Header append Content-Encoding gzip
+					# Force proxies to cache gzipped &
+					# non-gzipped css/js files separately.
+					Header append Vary Accept-Encoding
+				</FilesMatch>
+			</IfModule>
+
+			AddOutputFilterByType DEFLATE text/css text/html text/plain text/xml application/xml text/javascript application/javascript
+			AddOutputFilterByType DEFLATE font/opentype font/otf font/ttf font/woff
+		</IfModule>
 	
 		# With this approach, you can't check for the existence of the resource.
 #		ProxyPassMatch "^/([^.]+\.php(/.*)?)$" "unix:/run/php-fpm/rainloop.sock|fcgi://127.0.0.1/home/rainloop/public_html/" enablereuse=on flushpackets=on
