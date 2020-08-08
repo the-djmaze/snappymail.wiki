@@ -9,7 +9,17 @@ Best practice would be to install webmail on a seperate server, rather than on t
 ## Requirements
 
 Rainloop-djmaze requires PHP 7.3 (or a newer version) with the following extensions:
+* cURL
 * mbstring
+* Zlib
+Optional extensions:
+* exif
+* gd
+* iconv
+* openssl
+* uuid (PECL)
+* xxtea (PECL)
+* yaml (PECL)
 
 ## General instructions
 
