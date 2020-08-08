@@ -123,3 +123,65 @@ server {
 
 }
 ```
+
+### Apache + PHP-FPM
+```
+Listen 2096
+<Macro VHWebMail $host>
+	<VirtualHost *:2096>
+		ServerName $host
+		ServerAdmin webmaster@$host
+		DocumentRoot /home/rainloop/public_html
+	
+#		RemoveHandler cgi-script .cgi .pl .plx .ppl .perl
+		UseCanonicalName Off
+		<Directory /home/rainloop/public_html>
+			Options -ExecCGI -Includes -Indexes
+#			DirectoryIndex index.html index.php
+			AllowOverride All
+			Require all granted
+		</Directory>
+	
+		<IfModule userdir_module>
+			<IfModule !mpm_itk.c>
+				<IfModule !ruid2_module>
+					<IfModule !mod_passenger.c>
+						UserDir disabled
+						UserDir enabled rainloop
+					</IfModule>
+				</IfModule>
+			</IfModule>
+		</IfModule>
+		<IfModule mpm_itk.c>
+			AssignUserID rainloop rainloop
+		</IfModule>
+	
+		<IfModule include_module>
+			<Directory "/home/rainloop/public_html">
+				SSILegacyExprParser On
+			</Directory>
+		</IfModule>
+	
+		# With this approach, you can't check for the existence of the resource.
+#		ProxyPassMatch "^/([^.]+\.php(/.*)?)$" "unix:/run/php-fpm/rainloop.sock|fcgi://127.0.0.1/home/rainloop/public_html/" enablereuse=on flushpackets=on
+		# With this approach, you can check for the existence of the resource prior to proxying to the php-fpm backend.
+		<Proxy "fcgi://rainloop/" enablereuse=on flushpackets=on>
+		</Proxy>
+		<FilesMatch \.(php|phar)$>
+			AcceptPathInfo On
+			SetEnvIfNoCase ^Authorization$ "(.+)" HTTP_AUTHORIZATION=$1
+			SetHandler "proxy:unix:/run/php-fpm/rainloop.sock|fcgi://rainloop/"
+		</FilesMatch>
+
+		ErrorLog /home/rainloop/logs/$host-https_error.log
+		TransferLog /home/rainloop/logs/$host-https_access.log
+		LogLevel warn
+
+		SSLEngine on
+		SSLCertificateFile /etc/letsencrypt/live/$host/fullchain.pem
+		SSLCertificateKeyFile /etc/letsencrypt/live/$host/privkey.pem
+	</VirtualHost>
+</Macro>
+
+use VHWebMail webmail.example.com
+```
