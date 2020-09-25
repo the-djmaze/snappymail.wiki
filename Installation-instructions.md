@@ -39,6 +39,13 @@ find /var/www/webmail -type d -exec chmod 755 {} \;
 find /var/www/webmail -type f -exec chmod 644 {} \;
 chown -R www-data:www-data /var/www/webmail
 ```
+5. Open the admin UI to configure your mail server settings. Login with user "admin" and password "12345". If you have problems to call the admin UI, please try it in private mode of your browser. This way cookies and other cached data of previous installations are ignored.
+
+:heavy_exclamation_mark: Be sure to immediately change the default password!
+```
+www.yourdomain.com/webmail?admin
+```
+
 
 ## Webserver configuration
 ### Nginx
