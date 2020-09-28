@@ -3,7 +3,7 @@ The FAQ should help to find solutions to common problems.
 ## How do I enable logging?
 Logs help the developer a lot to identify and fix problems. Logs are enabled in the 'application.ini' file, that can be found in the directory '.../data/\_data\_/\_default\_/configs' of your SnappyMail installation. There are different types of logs:
 * Server side log (PHP)
-  * Under 'logs', set 'enable = On'.
+  * Under [logs], set 'enable = On'.
   * Get your log from '.../data/\_data\_/\_default\_/logs'.
 * Client side log (Javascript)
   * Under [labs], set 'use_app_debug_js = On'.
