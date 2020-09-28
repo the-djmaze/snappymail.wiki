@@ -1,0 +1,1 @@
+The FAQ should help to find solutions to common problems.
