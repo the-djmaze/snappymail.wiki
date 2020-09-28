@@ -1,4 +1,4 @@
-# Rainloop-djmaze
+# SnappyMail
 
 _This project is a fork of Rainloop and aims to apply hardening, modernization and a more lightweight experience._
 
