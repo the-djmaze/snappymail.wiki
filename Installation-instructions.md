@@ -143,6 +143,13 @@ Listen 2096
 		ServerName $host
 		ServerAdmin webmaster@$host
 		DocumentRoot /home/rainloop/public_html
+
+# Security headers
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Xss-Protection "1; mode=block"
+Header always set Referrer-Policy "no-referrer"
+Header always set X-Frame-Options "SAMEORIGIN"
 	
 #		RemoveHandler cgi-script .cgi .pl .plx .ppl .perl
 		UseCanonicalName Off
