@@ -12,11 +12,17 @@ _This fork implements the following changes in comparison to upstream:_
 
 * **Privacy/GDPR friendly** (removed Sentry, Gravatar, Facebook, Google, Twitter, DropBox, OwnCloud and X-Mailer links/inclusion)
 * **More secure admin hashing algorithm** (uses password_hash/password_verify)
-* **Auth failed attempts written to syslog**
+* **Added features/functionality:**
+  * Auth failed attempts written to syslog (for fail2ban and others)
+  * Option to remove background/font colors from messages for real "dark mode"
+  * Modified [Squire](https://github.com/neilj/Squire) HTML editor as replacement for CKEditor
+  * Better memory garbage collection management
+  * Advanced Sieve filter scripts editor
+  * No user-agent detection (use device width)
+  * Split Admin specific JavaScript code from User code
 * **More modern PHP approach:**
-  * CRLF => LF line endings
   * Requires PHP 7.3+ with the mbstring extension
-  * Replaced pclZip with ZipArchive
+  * Replaced pclZip with PharData and ZipArchive
   * Prefer the yaml extension, fallback to the old Spyc
 * **Removed features/functionality:**
   * Background video support
@@ -26,6 +32,7 @@ _This fork implements the following changes in comparison to upstream:_
   * POP3 support (this fork supports only IMAP)
 * **Ongoing removal of old JavaScript code**
 * **Dropped gulp-uglify in favor of gulp-terser**
+* **Replaced webpack with rollup**
 
 ## Removal of old JavaScript
 
