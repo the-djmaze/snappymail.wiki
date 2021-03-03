@@ -1,14 +1,14 @@
 # Installation
 
-This article helps with the setup of Rainloop, it assumes a server that runs without a control panel (like cPanel, Plesk, DirectAdmin, etc). Instructions for servers with a control panel will follow.
+This article helps with the setup of SnappyMail, it assumes a server that runs without a control panel (like cPanel, Plesk, DirectAdmin, etc). Instructions for servers with a control panel will follow.
 
 ## Security considerations
 
-Best practice would be to install webmail on a seperate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this Rainloop fork, PHP doesn't have a perfect track record. Thus, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, it increases the scalability and stability.
+Best practice would be to install webmail on a seperate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this RainLoop fork, PHP doesn't have a perfect track record. Thus, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, it increases the scalability and stability.
 
 ## Requirements
 
-Rainloop-djmaze requires PHP 7.3 (or a newer version) with the following extensions:
+SnappyMail requires PHP 7.3 (or a newer version) with the following extensions:
 * cURL
 * mbstring
 * Zlib
@@ -27,11 +27,11 @@ Supported Browsers: Google Chrome 68+, Firefox 56+, Safari 12+, Edge 44+
 
 ## General instructions
 
-1. Grab the latest release [from the releases page](https://github.com/the-djmaze/rainloop-webmail/releases).
+1. Grab the latest release [from the releases page](https://github.com/the-djmaze/SnappyMail/releases).
 2. Extract the release.
 3. Move the resulting directory to the document root of the (sub)domain that is serving webmail:
 ```
-mv rainloop-1.14.0-djmaze /var/www/webmail
+mv snappymail-2.x.x /var/www/webmail
 ```
 4. Set the correct permissions and change the owner:
 ```
@@ -142,7 +142,7 @@ Listen 2096
 	<VirtualHost *:2096>
 		ServerName $host
 		ServerAdmin webmaster@$host
-		DocumentRoot /home/rainloop/public_html
+		DocumentRoot /home/snappymail/public_html
 
 # Security headers
 Header always set Strict-Transport-Security "max-age=31536000"
@@ -153,7 +153,7 @@ Header always set X-Frame-Options "SAMEORIGIN"
 	
 #		RemoveHandler cgi-script .cgi .pl .plx .ppl .perl
 		UseCanonicalName Off
-		<Directory /home/rainloop/public_html>
+		<Directory /home/snappymail/public_html>
 			Options -ExecCGI -Includes -Indexes
 #			DirectoryIndex index.html index.php
 			AllowOverride All
@@ -165,17 +165,17 @@ Header always set X-Frame-Options "SAMEORIGIN"
 				<IfModule !ruid2_module>
 					<IfModule !mod_passenger.c>
 						UserDir disabled
-						UserDir enabled rainloop
+						UserDir enabled snappymail
 					</IfModule>
 				</IfModule>
 			</IfModule>
 		</IfModule>
 		<IfModule mpm_itk.c>
-			AssignUserID rainloop rainloop
+			AssignUserID snappymail snappymail
 		</IfModule>
 	
 		<IfModule include_module>
-			<Directory "/home/rainloop/public_html">
+			<Directory "/home/snappymail/public_html">
 				SSILegacyExprParser On
 			</Directory>
 		</IfModule>
@@ -220,18 +220,18 @@ Header always set X-Frame-Options "SAMEORIGIN"
 		</IfModule>
 	
 		# With this approach, you can't check for the existence of the resource.
-#		ProxyPassMatch "^/([^.]+\.php(/.*)?)$" "unix:/run/php-fpm/rainloop.sock|fcgi://127.0.0.1/home/rainloop/public_html/" enablereuse=on flushpackets=on
+#		ProxyPassMatch "^/([^.]+\.php(/.*)?)$" "unix:/run/php-fpm/snappymail.sock|fcgi://127.0.0.1/home/snappymail/public_html/" enablereuse=on flushpackets=on
 		# With this approach, you can check for the existence of the resource prior to proxying to the php-fpm backend.
-		<Proxy "fcgi://rainloop/" enablereuse=on flushpackets=on>
+		<Proxy "fcgi://snappymail/" enablereuse=on flushpackets=on>
 		</Proxy>
 		<FilesMatch \.(php|phar)$>
 			AcceptPathInfo On
 			SetEnvIfNoCase ^Authorization$ "(.+)" HTTP_AUTHORIZATION=$1
-			SetHandler "proxy:unix:/run/php-fpm/rainloop.sock|fcgi://rainloop/"
+			SetHandler "proxy:unix:/run/php-fpm/snappymail.sock|fcgi://snappymail/"
 		</FilesMatch>
 
-		ErrorLog /home/rainloop/logs/$host-https_error.log
-		TransferLog /home/rainloop/logs/$host-https_access.log
+		ErrorLog /home/snappymail/logs/$host-https_error.log
+		TransferLog /home/snappymail/logs/$host-https_access.log
 		LogLevel warn
 
 		SSLEngine on
