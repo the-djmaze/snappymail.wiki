@@ -27,7 +27,7 @@ _This fork implements the following changes in comparison to upstream:_
 * **Removed features/functionality:**
   * Background video support
   * BackwardCapability (class \RainLoop\Account)
-  * ChangePassword (_plugins won't work_)
+  * ChangePassword (re-implemented as plugin)
   * OAuth support
   * POP3 support (this fork supports only IMAP)
 * **Ongoing removal of old JavaScript code**
