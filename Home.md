@@ -53,36 +53,36 @@ RainLoop 1.15 vs SnappyMail
 
 |js/*           	|RainLoop 	|Snappy   	|
 |---------------	|--------:	|--------:	|
-|admin.js        	|2.158.025	|  110.283	|
-|app.js          	|4.215.733	|  518.179	|
-|boot.js         	|  672.433	|    4.726	|
-|libs.js         	|  647.679	|  227.780	|
+|admin.js        	|2.158.025	|   91.598	|
+|app.js          	|4.215.733	|  454.046	|
+|boot.js         	|  672.433	|    2.861	|
+|libs.js         	|  647.679	|  217.881	|
 |polyfills.js    	|  325.908	|        0	|
 |serviceworker.js	|        0	|      285	|
-|TOTAL           	|8.019.778	|  861.253	|
+|TOTAL           	|8.019.778	|  766.671	|
 
 |js/min/*       	|RainLoop 	|Snappy   	|RL gzip	|SM gzip	|RL brotli	|SM brotli	|
 |---------------	|--------:	|--------:	|------:	|------:	|--------:	|--------:	|
-|admin.min.js    	|  255.514	|   55.895	| 73.899	| 15.992	| 60.674 	| 14.239	|
-|app.min.js      	|  516.000	|  252.825	|140.430	| 73.089	|110.657 	| 61.565	|
-|boot.min.js     	|   66.456	|    2.525	| 22.553	|  1.391	| 20.043 	|  1.201	|
-|libs.min.js     	|  574.626	|  115.768	|177.280	| 42.792	|151.855 	| 38.097	|
-|polyfills.min.js	|   32.608	|        0	| 11.315	|      0	| 10.072 	|      0	|
-|TOTAL           	|1.445.204	|  427.013	|425.477	|133.264	|353.301 	|115.102	|
-|TOTAL (no admin)	|1.189.690	|  371.118	|351.061	|117.272	|292.627 	|100.863	|
+|admin.min.js    	|  255.514	|   47.631	| 73.899	| 14.320	| 60.674  	| 12.796	|
+|app.min.js      	|  516.000	|  233.722	|140.430	| 68.676	|110.657  	| 58.037	|
+|boot.min.js     	|   66.456	|    1.621	| 22.553	|    968	| 20.043  	|    810	|
+|libs.min.js     	|  574.626	|  106.182	|177.280	| 38.479	|151.855  	| 34.497	|
+|polyfills.min.js	|   32.608	|        0	| 11.315	|      0	| 10.072  	|      0	|
+|TOTAL           	|1.445.204	|  389.156	|425.477	|122.443	|353.301  	|106.140	|
+|TOTAL (no admin)	|1.189.690	|  341.525	|351.061	|108.123	|292.627  	| 93.344	|
 
-For a user its around 66% smaller and faster than traditional RainLoop.
+For a user its around 68% smaller and faster than traditional RainLoop.
 
 
 
 |css/*       	|RainLoop	|Snappy   	|RL gzip	|SM gzip	|SM brotli	|
-|------------	|-------:	|-------:	|------:	|------:	|--------:	|
-|app.css     	| 340.334	| 113.842	| 46,959	| 19.342	| 16.575	|
-|app.min.css 	| 274.791	|  94.441	| 39.618	| 17.414	| 15.264	|
-|boot.css    	|       	|   2.066	|       	|    913	|    742	|
-|boot.min.css	|       	|   1.696	|       	|    818	|    664	|
-|admin.css    	|       	|  52.753	|       	| 10.259	|  8.964	|
-|admin.min.css	|       	|  42.311	|       	|  9.098	|  8.088	|
+|------------	|-------:	|------:	|------:	|------:	|--------:	|
+|app.css     	| 340.334	| 98.323	| 46,959	| 17.821	| 15.355	|
+|app.min.css 	| 274.791	| 80.298	| 39.618	| 15.963	| 14.045	|
+|boot.css    	|       	|  1.326	|       	|    664	|    545	|
+|boot.min.css	|       	|  1.071	|       	|    590	|    474	|
+|admin.css    	|       	| 40.369	|       	|  8.467	|  7.389	|
+|admin.min.css	|       	| 31.901	|       	|  7.430	|  6.599	|
 
 
 ### Replaced CKEditor with Squire
@@ -97,10 +97,3 @@ Still TODO:
 |--------	|-------:	|-------:	|------:	|--------:	|
 |squire  	| 128.826	|  47.074	| 33.671	|   15.596	|
 |ckeditor	|       ?	| 520.035	|      ?	|  155.916	|
-
-
-
-## PHP73 branch
-
-There is a branch that only incorporates the PHP 7.3 changes, this branch can be found at
-https://github.com/the-djmaze/SnappyMail/tree/php73
