@@ -4,11 +4,11 @@ This article helps with the setup of SnappyMail, it assumes a server that runs w
 
 ## Security considerations
 
-Best practice would be to install webmail on a seperate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this RainLoop fork, PHP doesn't have a perfect track record. Thus, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, it increases the scalability and stability.
+Best practice would be to install webmail on a separate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this RainLoop fork, PHP doesn't have a perfect track record. Thus, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, it increases the scalability and stability.
 
 ## Requirements
 
-SnappyMail requires PHP 7.3 (or a newer version) with the following extensions:
+SnappyMail requires PHP 7.4 (or a newer version) with the following extensions:
 * cURL
 * mbstring
 * Zlib
@@ -16,14 +16,16 @@ SnappyMail requires PHP 7.3 (or a newer version) with the following extensions:
 Optional extensions:
 * exif
 * gd
+* gmagick or imagemagick
 * iconv
+* intl
 * openssl
 * PDO (MySQL/PostgreSQL/SQLite) (for contacts)
+* phpiredis
 * uuid (PECL)
 * xxtea (PECL)
-* yaml (PECL)
 
-Supported Browsers: Google Chrome 68+, Firefox 56+, Safari 12+, Edge 44+
+Supported Browsers: Google Chrome 69+, Firefox 69+, Safari 12+, Edge 79+
 
 ## General instructions
 
