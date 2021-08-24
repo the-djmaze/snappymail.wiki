@@ -12,6 +12,7 @@ SnappyMail requires PHP 7.4 (or a newer version) with the following extensions:
 * cURL
 * mbstring
 * Zlib
+* xml
 
 Optional extensions:
 * exif
@@ -21,7 +22,7 @@ Optional extensions:
 * intl
 * openssl
 * PDO (MySQL/PostgreSQL/SQLite) (for contacts)
-* phpiredis
+* phpredis
 * uuid (PECL)
 * xxtea (PECL)
 
