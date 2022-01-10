@@ -9,22 +9,27 @@ Best practice would be to install webmail on a separate server, rather than on t
 ## Requirements
 
 SnappyMail requires PHP 7.4 (or a newer version) with the following extensions:
-* cURL
 * mbstring
 * Zlib
-* xml
+* json
+* libxml
+* dom
 
 Optional extensions:
+* cURL
 * exif
 * gd
 * gmagick or imagemagick
 * iconv
 * intl
+* ldap
 * openssl
 * PDO (MySQL/PostgreSQL/SQLite) (for contacts)
 * phpredis
+* Sodium
 * uuid (PECL)
 * xxtea (PECL)
+* zip
 
 Supported Browsers: Google Chrome 69+, Firefox 69+, Safari 12+, Edge 79+
 
