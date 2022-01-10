@@ -6,7 +6,7 @@ So if you have something like `/home/webmail/public_html/snappymail/v/0.0.0/`
 The custom themes should be in `/home/webmail/public_html/themes/`.
 
 In there create a theme folder with file `styles.css`.<br>
-Like: `/home/webmail/public_html/themes/[themename]/styles.css`.<br>
+Like: `[root]/themes/[themename]/styles.css`.<br>
 You can copy the content of https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/themes/example.css as a start for your custom theme.
 
 You can also use images like:
