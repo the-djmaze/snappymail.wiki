@@ -25,7 +25,7 @@ Optional extensions:
 * ldap
 * openssl
 * PDO (MySQL/PostgreSQL/SQLite) (for contacts)
-* phpredis
+* redis
 * Sodium
 * uuid (PECL)
 * xxtea (PECL)
