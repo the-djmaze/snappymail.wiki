@@ -48,12 +48,12 @@ This combination is also possible and follows the above rules.
 For a good understanding we explain each possible method.
 
 ## OpenPGP.js sign + GnuPG encrypt
-This is the primary choice used.
+This is the primary choice used as it follows all above mentioned rules.
 
-## OpenPGP.js sign + encrypt
+## OpenPGP.js
 Happens when GnuPG is not installed on the server or doesn't have all required public keys.
 
-## GnuPG sign + encrypt
+## GnuPG
 Happens when OpenPGP.js doesn't have the private key to sign messages.
 
 ## Mailvelope
