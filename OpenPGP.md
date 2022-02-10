@@ -41,3 +41,21 @@ Use the special button in compose window to activate.
 1. Encrypt only text & attachments
 2. HTML not possible
 3. Done in browser, so send to server encrypted
+
+
+# Sign and Encrypt
+This combination is also possible and follows the above rules.
+For a good understanding we explain each possible method.
+
+## OpenPGP.js sign + GnuPG encrypt
+This is the primary choice used.
+
+## OpenPGP.js sign + encrypt
+Happens when GnuPG is not installed on the server or doesn't have all required public keys.
+
+## GnuPG sign + encrypt
+Happens when OpenPGP.js doesn't have the private key to sign messages.
+
+## Mailvelope
+Not possible, because you can't select the private key to sign with.
+Only the default key is used and that is an issue when sending from different e-mail addresses then the Mailvelope default on and we can't see which is the default.
