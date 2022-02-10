@@ -41,4 +41,3 @@ Use the special button in compose window to activate.
 1. Encrypt only text & attachments
 2. HTML not possible
 3. Done in browser, so send to server encrypted
-4. This is secondary choice
