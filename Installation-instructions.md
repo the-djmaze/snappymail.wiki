@@ -63,6 +63,21 @@ To upgrade the installation, you simply need to upload files from the new packag
 
 All the additional reconfiguration will be done by the product on next run.
 
+## Migration/Upgrade from RainLoop
+SnappyMail is a semi-drop-in replacement for RainLoop. Due to changes in the plugin/extension management code, most plugins from RainLoop are not compatible, so you will need to replace them with equivalents from this SnappyMail repository, or if they're custom plugins, modify the code for compatibility with SnappyMail. See the plugins directory in this repository for samples to determine how best to modify your custom plugins to work with SnappyMail.
+
+If you have very few plugins activated, you can expect minimal downtime from this migration. If there are many, it may take several hours to replace them all with compatible code.
+
+1. Backup your RainLoop directory and database (this is essential in case of issues with the migration)
+2. In the RainLoop admin, make note of each plugin you have which is activated and check to be sure a [SnappyMail equivalent exists here](https://github.com/the-djmaze/snappymail/tree/master/plugins). If you have plugins for which there is no equivalent, you'll need to write that code or hire a dev to do so before proceeding.
+3. Extract the latest SnappyMail release over top of your RainLoop folder structure (the data folder is not touched)
+4. Navigate to `data/_data_/_default_/plugins` and backup the contents (`tar -cvzf rainloop_plugins.tgz *`) then erase the folder contents.
+5. Ensure file and folder permissions are set correctly by running the commands above under "Set the correct permissions"
+5. Visit the SnappyMail admin URL and attempt logging in as the admin. If admin login fails, with an unknown error, edit `data/_data_/_default_/configs/application.ini` and comment out the admin_password line (`;admin_password=`) then try your admin login again using the newly generated password that SnappyMail placed in `data/_data_/_default_/admin_password.txt`
+6. Once you have successfully logged in as admin, remove that admin_password.txt file and either save or change the password to another secure value
+7. Install each SnappyMail replacement plugin for the plugins you noted in step (2)
+
+[Reference Issue](https://github.com/the-djmaze/snappymail/issues/271)
 
 ## Webserver configuration
 ### Nginx
