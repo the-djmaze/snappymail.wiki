@@ -63,6 +63,8 @@ To upgrade the installation, you simply need to upload files from the new packag
 
 All the additional reconfiguration will be done by the product on next run.
 
+When the everything works, you may remove any old version that resides in /snappymail/v/.
+
 ## Migration/Upgrade from RainLoop
 SnappyMail is a semi-drop-in replacement for RainLoop. Due to changes in the plugin/extension management code, most plugins from RainLoop are not compatible, so you will need to replace them with equivalents from this SnappyMail repository, or if they're custom plugins, modify the code for compatibility with SnappyMail. See the plugins directory in this repository for samples to determine how best to modify your custom plugins to work with SnappyMail.
 
