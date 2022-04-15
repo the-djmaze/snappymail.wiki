@@ -6,6 +6,10 @@ _This project is a fork of Rainloop and aims to apply hardening, modernization a
 
 For a detailed overview on installing SnappyMail, please see the [installation instructions](https://github.com/the-djmaze/snappymail/wiki/Installation-instructions).
 
+## Development
+
+To learn how to contribute code to SnappyMail, please see the [contributing instructions](https://github.com/the-djmaze/snappymail/blob/master/CONTRIBUTING.md).
+
 ## Changes
 
 _This fork implements the following changes in comparison to upstream:_
