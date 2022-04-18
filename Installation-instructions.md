@@ -78,6 +78,7 @@ If you have very few plugins activated, you can expect minimal downtime from thi
 5. Visit the SnappyMail admin URL and attempt logging in as the admin. If admin login fails, with an unknown error, edit `data/_data_/_default_/configs/application.ini` and comment out the admin_password line (`;admin_password=`) then try your admin login again using the newly generated password that SnappyMail placed in `data/_data_/_default_/admin_password.txt`
 6. Once you have successfully logged in as admin, remove that admin_password.txt file and either save or change the password to another secure value
 7. Install each SnappyMail replacement plugin for the plugins you noted in step (2)
+8. Change the value for `detect_image_exif_orientation` to `off` in `data/_data_/_default_/configs/application.ini` otherwise inline images will not display. See reference Issue #305 for details.
 
 [Reference Issue](https://github.com/the-djmaze/snappymail/issues/271)
 
