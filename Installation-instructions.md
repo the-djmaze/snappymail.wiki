@@ -59,7 +59,7 @@ www.yourdomain.com/webmail?admin
 ```
 
 ### GPG verify
-The GPG key can be found at several places:
+The GPG key to verify a package can be found at several places:
 * https://keyserver.ubuntu.com Hockeypuck OpenPGP keyserver
 https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x1016e47079145542f8ba133548208ba13290f3eb
 * https://snappymail.eu/repository/deb/48208BA13290F3EB.asc
