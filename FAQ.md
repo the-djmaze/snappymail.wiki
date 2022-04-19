@@ -6,7 +6,7 @@ Logs help the developer a lot to identify and fix problems. Logs are enabled in 
 * Server side log (PHP)
   * Under [logs], set `enable = On`.
   * Get your log from `…/data/_data_/_default_/logs`.
-  * Under [logs] you can change also `level = 4` to show/hide some messages from the logs.
+  * Under [logs] you can also change `level = 4` to show/hide some messages from the logs.
 * Client side log (Javascript)
   * Under [labs], set `use_app_debug_js = On`.
   * Click F12 to open the console in your browser and get the log from there.
