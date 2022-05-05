@@ -32,7 +32,7 @@ Optional extensions:
 * xxtea (PECL)
 * zip
 
-Supported Browsers: Google Chrome 69+, Firefox 69+, Safari 12+, Edge 79+
+Supported Browsers: Google Chrome 69+, Firefox 78+, Safari 12+, Edge 79+
 
 ## General instructions
 
