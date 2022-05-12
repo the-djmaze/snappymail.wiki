@@ -17,20 +17,20 @@ SnappyMail requires PHP 7.4 (or a newer version) with the following extensions:
 
 Optional extensions:
 * cURL
-* exif
-* gd, gmagick or imagemagick
-* gnupg
-* iconv
-* intl
-* ldap
-* openssl
+* exif (when `image_exif_auto_rotate = On` and GD installed)
+* gd, gmagick or imagemagick (for image resize and rotation)
+* gnupg (encrypte/signed emails)
+* iconv (is only used for `iconv_mime_encode` but not really needed either)
+* intl (is used for IDN domain names, when not installed a PHP version is used)
+* ldap (for contacts)
+* openssl (for better encryption then XXTEA)
 * PDO (MySQL/PostgreSQL/SQLite) (for contacts)
-* redis
-* Sodium
-* Tidy
+* redis (beta caching driver)
+* Sodium (for even better encryption then XXTEA and OpenSSL)
+* Tidy (tries to repair outgoing messages HTML structure)
 * uuid (PECL)
-* xxtea (PECL)
-* zip
+* xxtea (PECL, to be faster then xxtea.php)
+* zip (to download mail attachments as zip)
 
 Supported Browsers: Google Chrome 69+, Firefox 78+, Safari 12+, Edge 79+
 
