@@ -89,6 +89,22 @@ If you have very few plugins activated, you can expect minimal downtime from thi
 
 [Reference Issue](https://github.com/the-djmaze/snappymail/issues/271)
 
+## Debian / Devuan
+
+The repository is at https://snappymail.eu/repository/deb/
+
+To use it, do:
+1. `mkdir /etc/apt/keyrings/`
+2. `wget -O- https://snappymail.eu/repository/deb/48208BA13290F3EB.asc | gpg --dearmor > /etc/apt/keyrings/snappymail.gpg`
+or `wget -O- https://snappymail.eu/repository/deb/48208BA13290F3EB.asc | gpg --dearmor > /etc/apt/trusted.gpg.d/snappymail.gpg`
+3. Create `cat /etc/apt/sources.list.d/snappymail.list` with following line.
+```
+deb [signed-by=/etc/apt/keyrings/snappymail.gpg] https://snappymail.eu/repository/deb ./
+```
+4. `apt update`
+5. `apt install snappymail`
+
+
 ## Webserver configuration
 ### Nginx
 ```
