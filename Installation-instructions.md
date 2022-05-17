@@ -104,6 +104,7 @@ deb [signed-by=/etc/apt/keyrings/snappymail.gpg] https://snappymail.eu/repositor
 4. `apt update`
 5. `apt install snappymail`
 
+Information is also available at #185
 
 ## Webserver configuration
 ### Nginx
