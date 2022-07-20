@@ -89,11 +89,13 @@ If you have very few plugins activated, you can expect minimal downtime from thi
 
 [Reference Issue](https://github.com/the-djmaze/snappymail/issues/271)
 
-## Arch Linux
+## Integrations
+
+### Arch Linux
 
 https://aur.archlinux.org/packages/snappymail
 
-## Debian / Devuan
+### Debian / Devuan
 
 The repository is at https://snappymail.eu/repository/deb/
 
@@ -110,15 +112,15 @@ deb [signed-by=/etc/apt/keyrings/snappymail.gpg] https://snappymail.eu/repositor
 
 Information is also available at https://github.com/the-djmaze/snappymail/issues/185
 
-## Cloudron
+### Cloudron
 
 https://www.cloudron.io/store/eu.snappymail.cloudronapp.html
 
-## FreeBSD
+### FreeBSD
 
 https://www.freshports.org/mail/snappymail/
 
-## YunoHost
+### YunoHost
 
 https://github.com/YunoHost-Apps/snappymail_ynh
 
