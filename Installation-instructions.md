@@ -89,6 +89,10 @@ If you have very few plugins activated, you can expect minimal downtime from thi
 
 [Reference Issue](https://github.com/the-djmaze/snappymail/issues/271)
 
+## Arch Linux
+
+https://aur.archlinux.org/packages/snappymail
+
 ## Debian / Devuan
 
 The repository is at https://snappymail.eu/repository/deb/
@@ -105,6 +109,10 @@ deb [signed-by=/etc/apt/keyrings/snappymail.gpg] https://snappymail.eu/repositor
 5. `apt install snappymail`
 
 Information is also available at https://github.com/the-djmaze/snappymail/issues/185
+
+## FreeBSD
+
+https://www.freshports.org/mail/snappymail/
 
 ## Webserver configuration
 ### Nginx
