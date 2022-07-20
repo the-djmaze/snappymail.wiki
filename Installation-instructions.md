@@ -110,9 +110,17 @@ deb [signed-by=/etc/apt/keyrings/snappymail.gpg] https://snappymail.eu/repositor
 
 Information is also available at https://github.com/the-djmaze/snappymail/issues/185
 
+## Cloudron
+
+https://www.cloudron.io/store/eu.snappymail.cloudronapp.html
+
 ## FreeBSD
 
 https://www.freshports.org/mail/snappymail/
+
+## YunoHost
+
+https://github.com/YunoHost-Apps/snappymail_ynh
 
 ## Webserver configuration
 ### Nginx
