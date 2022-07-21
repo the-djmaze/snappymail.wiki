@@ -68,7 +68,7 @@ You can move the `data` folder outside public http access for security.
  */
 //define('APP_DATA_FOLDER_PATH', dirname(__DIR__) . '/snappymail-data/');
 //define('APP_DATA_FOLDER_PATH', '/var/external-snappymail-data-folder/');
-define('APP_DATA_FOLDER_PATH', '/var/external-snappymail-data-folder/');
+define('APP_DATA_FOLDER_PATH', '/var/lib/snappymail/');
 ```
 
 ### GPG verify
