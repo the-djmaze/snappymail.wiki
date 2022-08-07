@@ -21,3 +21,4 @@ This is a security feature. You can enable it the following way:
 SnappyMail requires Sieve for managing filters.
 Sieve must be installed on the IMAP server and integrated in the IMAP daemon.
 Currently there is no other way to manage filters.
+When the IMAP supports Sieve, you can enable this in the ?admin at Domains => domain
