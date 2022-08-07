@@ -16,3 +16,8 @@ This is a security feature. You can enable it the following way:
 * Login to the admin UI.
 * Go to settings.
 * Enable 'Use local proxy for external images'.
+
+## Enable Filters
+SnappyMail requires Sieve for managing filters.
+Sieve must be installed on the IMAP server and integrated in the IMAP daemon.
+Currently there is no other way to manage filters.
