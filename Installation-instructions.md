@@ -132,6 +132,10 @@ https://www.cloudron.io/store/eu.snappymail.cloudronapp.html
 
 https://www.freshports.org/mail/snappymail/
 
+### Nextcloud
+
+https://github.com/the-djmaze/snappymail/issues/96
+
 ### YunoHost
 
 https://github.com/YunoHost-Apps/snappymail_ynh
