@@ -134,7 +134,7 @@ https://www.freshports.org/mail/snappymail/
 
 ### Nextcloud
 
-https://github.com/the-djmaze/snappymail/issues/96
+https://apps.nextcloud.com/apps/snappymail
 
 ### NixOS
 https://github.com/NixOS/nixpkgs/tree/master/pkgs/servers/snappymail
