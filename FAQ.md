@@ -21,7 +21,7 @@ This is a security feature. You can enable it the following way:
 SnappyMail requires Sieve for managing filters.
 Sieve must be installed on the IMAP server and integrated in the IMAP daemon.
 Currently there is no other way to manage filters.
-When the IMAP supports Sieve, you can enable this in the Admin Panel of SnappyMail (?admin) at Domains => <YOUR DOMAIN> => SIEVE.
+When the IMAP supports Sieve, you can enable this in the Admin Panel of SnappyMail (?admin) at Domains => "YOUR DOMAIN" => SIEVE.
 There you have to check "Allow sieve scripts" and enter the data of your server (normally your IMAP server).
 
 After enabling filters in the Admin Panel the users can enter in their settings and should see a new menu "Filters" where for example an vacation message can be activated.
