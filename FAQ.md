@@ -1,6 +1,12 @@
 # Frequently Asked Questions
 The FAQ should help to find solutions to common problems.
 
+## Admin login fails
+This is mostly due to the wrong login name or passphrase.
+Open application.ini and modify the admin name and pass there.
+Keep the passphrase setting empty and SnappyMail will create one (just like at install).
+For further issues check the logs.
+
 ## How do I enable logging?
 Logs help the developer a lot to identify and fix problems. Logs are enabled in the `application.ini` file, that can be found in the directory `…/data/_data_/_default_/configs` of your SnappyMail installation. There are different types of logs:
 * Server side log (PHP)
