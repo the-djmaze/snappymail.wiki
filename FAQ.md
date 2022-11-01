@@ -31,3 +31,9 @@ When the IMAP supports Sieve, you can enable this in the Admin Panel of SnappyMa
 There you have to check "Allow sieve scripts" and enter the data of your server (normally your IMAP server).
 
 After enabling filters in the Admin Panel the users can enter in their settings and should see a new menu "Filters" where for example an vacation message can be activated.
+
+## [105] Missing snappymail/v/x.x.x/include.php
+When you upgrade, a lot of files are replaced.
+If `/snappymail/v/x.x.x/` exists, open `/index.php` and check the value of `APP_VERSION`.
+When they are the same, your PHP OPcache does not reload the files and has the old file in cache and uses that.
+Reload your PHP-FPM or FastCGI to get this solved.
