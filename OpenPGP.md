@@ -59,3 +59,8 @@ Happens when OpenPGP.js doesn't have the private key to sign messages.
 ## Mailvelope
 Not possible, because you can't select the private key to sign with.
 Only the default key is used and that is an issue when sending from different e-mail addresses then the Mailvelope default on and we can't see which is the default.
+
+# GnuPG notes
+On the server GnuPG is used in one of two ways:
+* As PHP extension https://php.net/gnupg and must be version 1.5+
+* Else using the system command `gpg` when it is found using `which gpg` or in some `bin` directories
