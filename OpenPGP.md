@@ -64,3 +64,8 @@ Only the default key is used and that is an issue when sending from different e-
 On the server GnuPG is used in one of two ways:
 * As PHP extension https://php.net/gnupg and must be version 1.5+
 * Else using the system command `gpg` when it is found using `which gpg` or in some `bin` directories
+
+To know which your server is using, go to SnappyMail Admin -> About.
+There it will show a cross or check for GnuPG.
+* ✔ = PHP GnuPG extension is used
+* ❌ = gpg command line is used
