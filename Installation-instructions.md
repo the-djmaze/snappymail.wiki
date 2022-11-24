@@ -128,6 +128,10 @@ Information is also available at https://github.com/the-djmaze/snappymail/issues
 
 https://www.cloudron.io/store/eu.snappymail.cloudronapp.html
 
+### cPanel
+
+https://github.com/the-djmaze/snappymail/issues/697
+
 ### FreeBSD
 
 https://www.freshports.org/mail/snappymail/
