@@ -24,3 +24,11 @@ The following shall describe how SnappyMail initializes the activated extensions
 
 Because the `Init()` function of every plugin is called by `Manager.php` inside this function each plugin can register itself to be launched (=callback function) at various points in the code of SnappyMail (=**hooks**).
 Hooks and therefore the registered functions of the plugins are called by launching the function `RunHook` inside `app/libraries/RainLoop/Plugins/Manager.php`.
+
+## Example of a plugin class
+TBD:
+* insert example here / link to example plugin?
+* description of functions of a plugin that extends \RainLoop\Plugins\AbstractPlugin
+
+## Finding the best hook for your plugin
+As this documentation is under elaboration a possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.
