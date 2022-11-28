@@ -12,3 +12,15 @@ On the same menu you can find a list of plugins available for installation. This
 The source code of installed extensions is placed on your webserver inside the SnappyMail folder under `_data_/_default_/plugins/`. Therefore you can also install "non official" extensions or plugins in development by coping their code into a subfolder of this folder - keep in mind to set the correct access rights on this new files.
 
 ## How SnappyMail initializes the plugins
+
+The following shall describe how SnappyMail initializes the activated extensions. All files can be found in the SnappyMail repository under [snappymail/v/0.0.0/](https://github.com/the-djmaze/snappymail/tree/master/snappymail/v/0.0.0) and the following paths are relative to that folder.
+
+1. `include.php` calls `Rainloop\Service::Handle()` inside of `app/libraries/RainLoop/Service.php`
+2. `Service.php` calls `Api::Actions()` inside of `app/libraries/RainLoop/Api.php`.
+    * Additional info: Service.php afterwards goes ahead initializing for example the caching functions etc. and ends with a launch of the function BootEnd() in Actions.php
+3. `Api.php`creates the object `$oActions` by the class `app/libraries/RainLoop/Actions.php`.
+4. The constructor of `Actions.php` creates an object `$oPlugins` by the class `app/libraries/RainLoop/Plugins/Manager.php`.
+5. The constructor of `Manager.php` searches for active plugins. It then calls the `Init()` function of every active plugin.
+
+Because the `Init()` function of every plugin is called by `Manager.php` inside this function each plugin can register itself to be launched (=callback function) at various points in the code of SnappyMail (=**hooks**).
+Hooks and therefore the registered functions of the plugins are called by launching the function `RunHook` inside `app/libraries/RainLoop/Plugins/Manager.php`.
