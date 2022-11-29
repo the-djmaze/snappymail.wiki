@@ -64,7 +64,7 @@ Parameters passed to the plugins:
 
 #### login.credentials.step-2
 
-Hook will run after the checks described in [login.credentials.step-1](#login.credentials.step-1).
+Hook will run after the checks described in [login.credentials.step-1](#logincredentialsstep-1).
 
 Parameters passed to the plugins:
 ```PHP
