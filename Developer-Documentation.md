@@ -64,7 +64,7 @@ Parameters passed to the plugins:
 
 #### login.credentials.step-2
 
-Hook will run after the checks described in  if the given username (=mail address) of a user is valid and contains a domain-part. This hook can modify the mail address before other checks are done if this is necessary.
+Hook will run after the checks described in [login.credentials.step-1](#login.credentials.step-1).
 
 Parameters passed to the plugins:
 ```PHP
