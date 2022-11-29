@@ -28,7 +28,17 @@ Because the `Init()` function of every plugin is called by `Manager.php` inside 
 Hooks and therefore your registered functions of the plugin are called on multiple points inside the source of SnappyMail by launching the function `RunHook` of `app/libraries/RainLoop/Plugins/Manager.php`.
 
 ### Register your plugin to a specific hook
-The `Init()` function of a plugin can register one or more functions to be called when SnappyMail hits a specific hook inside the code. This can happen for example when a user inserts his credentials, an IMAP connection was successful or 
+The `Init()` function of a plugin can register one or more functions to be called when SnappyMail hits a specific hook inside the code. This can happen for example when a user inserts his credentials, an IMAP connection was successful or a message is going to be saved.
+
+To register the function `myCallbackFunction` inside of your index.php of your extension to the hook `login.success` you have to add the following to your `Init()` function:
+
+```
+$this->addHook("login.success", 'myCallbackFunction');
+```
+
+If in SnappyMail the hook `login.success` is executed, SnappyMail will pass an array with parameters to the function `RunHook` defined in `snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/Manager.php`. The length and content of the array with parameters depends on the specific hook. The function `RunHook` takes the array and passes the content as single parameters to your function `myCallbackFunction` - it will not hand over the array.
+
+Therefore the example function `myCallbackFunction` should be defined to handle one parameter `Account $oAccount` because `login.success` passes you ober the object of the account that was logged on.
 
 ### Example of a PHP plugin class
 TBD:
