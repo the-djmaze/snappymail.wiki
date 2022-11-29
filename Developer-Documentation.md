@@ -5,7 +5,7 @@ SnappyMail is a fork of the [RainLoop Webmail Project](https://github.com/RainLo
 The SnappyMail fork was initiated by the-djmaze because RainLoop does not seemed to be maintained regularly and had multiple security issues. SnappyMail therefore contains the code of Rainloop, but has been modified a lot to bring it to a next level.
 
 ## Logging and debugging
-Please have a look to https://github.com/the-djmaze/snappymail/wiki/FAQ#how-do-i-enable-logging how you can enable logging inside of SnappyMail.
+Please have a look to https://github.com/the-djmaze/snappymail/wiki/FAQ#how-do-i-enable-logging how you can enable logging inside of SnappyMail.\
 Developers should additionally know that the logs normally do not contain passwords and other sensitive data because `MailSo\Log\Logger::Write` replaces those words by `*******`.\
 If you really have to log passwords you can set the parameter `bool $bSearchSecretWords` of the function `Logger::Write` to `false` or modify the configuration of SnappyMail by changing the switch `hide_passwords` inside of `application.ini`.
 
