@@ -27,26 +27,50 @@ The following shall describe how SnappyMail initializes the activated extensions
 Because the `Init()` function of every plugin is called by `Manager.php` inside this function each plugin can register itself to be launched (=callback function) at various points in the code of SnappyMail (=**hooks**).
 Hooks and therefore your registered functions of the plugin are called on multiple points inside the source of SnappyMail by launching the function `RunHook` of `app/libraries/RainLoop/Plugins/Manager.php`.
 
-### Register your plugin to a specific hook
+### Example of a PHP plugin class
+TBD:
+* insert example here / link to example plugin?
+* description of functions of a plugin that extends \RainLoop\Plugins\AbstractPlugin
+
+### Hooks
+
+#### Register your plugin to a specific hook
 The `Init()` function of a plugin can register one or more functions to be called when SnappyMail hits a specific hook inside the code. This can happen for example when a user inserts his credentials, an IMAP connection was successful or a message is going to be saved.
 
 To register the function `myCallbackFunction` inside of your index.php of your extension to the hook `login.success` you have to add the following to your `Init()` function:
 
-```
-$this->addHook("login.success", 'myCallbackFunction');
+```PHP
+$this->addHook('login.success', 'myCallbackFunction');
 ```
 
 If in SnappyMail the hook `login.success` is executed, SnappyMail will pass an array with parameters to the function `RunHook` defined in `snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/Manager.php`. The length and content of the array with parameters depends on the specific hook. The function `RunHook` takes the array and passes the content as single parameters to your function `myCallbackFunction` - it will not hand over the array.
 
 Therefore the example function `myCallbackFunction` should be defined to handle one parameter `Account $oAccount` because `login.success` passes you ober the object of the account that was logged on.
 
-### Example of a PHP plugin class
-TBD:
-* insert example here / link to example plugin?
-* description of functions of a plugin that extends \RainLoop\Plugins\AbstractPlugin
+#### Finding the best hook for your plugin
+As this documentation is under elaboration a possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.\
+Also this is the only way to make sure that your plugin is called at the moment you need.
 
-### Finding the best hook for your plugin
-As this documentation is under elaboration a possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.
+### Available hooks
+
+#### login.credentials.step-1
+
+Hook will run before the checks if the given username (=mail address) of a user is valid and contains a domain-part. This hook can modify the mail address before other checks are done if this is necessary.
+
+Parameters passed to the plugins:
+```PHP
+	string &$sEmail
+```
+
+#### login.credentials.step-2
+
+Hook will run after the checks described in  if the given username (=mail address) of a user is valid and contains a domain-part. This hook can modify the mail address before other checks are done if this is necessary.
+
+Parameters passed to the plugins:
+```PHP
+	string &$sEmail
+	string &$sPassword
+```
 
 ## JavaScript Plugins
 
