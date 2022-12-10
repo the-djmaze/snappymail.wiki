@@ -50,7 +50,7 @@ $this->addHook('login.success', 'myCallbackFunction');
 
 If in SnappyMail the hook `login.success` is executed, SnappyMail will pass an array with parameters to the function `RunHook` defined in `snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/Manager.php`. The length and content of the array with parameters depends on the specific hook. The function `RunHook` takes the array and passes the content as single parameters to your function `myCallbackFunction` - it will not hand over the array.
 
-Therefore the example function `myCallbackFunction` should be defined to handle one parameter `Account $oAccount` because `login.success` passes you ober the object of the account that was logged on.
+Therefore the example function `myCallbackFunction` should be defined to handle one parameter `Account $oAccount` because `login.success` passes you over the object of the account that was logged on.
 
 #### Finding the best hook for your plugin
 As this documentation is under elaboration a possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.\
