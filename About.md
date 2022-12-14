@@ -1,16 +1,14 @@
-# SnappyMail
-
 _This project is a fork of Rainloop and aims to apply hardening, modernization and a more lightweight experience._
 
-## Installation
+# Installation
 
 For a detailed overview on installing SnappyMail, please see the [installation instructions](https://github.com/the-djmaze/snappymail/wiki/Installation-instructions).
 
-## Development
+# Development
 
 To learn how to contribute code to SnappyMail, please see the [contributing instructions](https://github.com/the-djmaze/snappymail/blob/master/CONTRIBUTING.md).
 
-## Changes
+# Changes
 
 _This fork implements the following changes in comparison to upstream:_
 
@@ -38,7 +36,7 @@ _This fork implements the following changes in comparison to upstream:_
 * **Dropped gulp-uglify in favor of gulp-terser**
 * **Replaced webpack with rollup**
 
-## Removal of old JavaScript
+# Removal of old JavaScript
 
 This fork uses downsized/simplified versions of scripts and has no support for Internet Explorer, resulting in increased performance and a smaller pageload - which benefits mobile devices. Things might work in Edge 15-18, Firefox 47-62 and Chrome 54-68 due to one polyfill for array.flat().
 
@@ -89,7 +87,7 @@ For a user its around 70% smaller and faster than traditional RainLoop.
 |admin.min.css	|       	| 24.578	|       	|  6.248	|  5.492	|
 
 
-### Replaced CKEditor with Squire
+## Replaced CKEditor with Squire
 The [Squire](https://github.com/neilj/Squire) implementation is not 100% compatible yet, but it shows the massive overhead of CKEditor.
 
 Still TODO:
