@@ -41,6 +41,8 @@ IMAP[INFO]: < ...\r\n
 IMAP[DEBUG]: 0.27842593193054 (TAG)
 ```
 
+## Finished total speed
+
 And finally it ends with the LOGOUT and the total time it took.
 ```
 IMAP[INFO]: Disconnected from "tcp://localhost:143" (success)
