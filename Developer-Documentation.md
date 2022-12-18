@@ -71,7 +71,7 @@ Also, this is the only way to make sure that your plugin is called at the moment
 ## Available hooks
 For a complete list of available hooks inside of SnappyMail see https://github.com/the-djmaze/snappymail/blob/master/plugins/README.md#hooks. Here we will describe some hooks to let you get an idea what in detail is described inside the README.md.
 
-### login.credentials.step-1
+### Example: login.credentials.step-1
 
 Hook will run before the checks if the given username (=mail address) of a user is valid and contains a domain-part. This hook can modify the mail address before other checks are done if this is necessary.
 
@@ -80,7 +80,7 @@ Parameters passed to the plugins:
 	string &$sEmail
 ```
 
-### login.credentials.step-2
+### Example: login.credentials.step-2
 
 Hook will run after the checks described in [login.credentials.step-1](#logincredentialsstep-1) when also the password of the users who tries to log in is available.
 
