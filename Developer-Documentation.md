@@ -94,6 +94,6 @@ Parameters passed to the plugins:
 Your plugin can use the function `addJs` ([definition](https://github.com/the-djmaze/snappymail/blob/d1263802826013f8da0d17c8bc763c0a4aa1e1b8/snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/AbstractPlugin.php#L193)) to inject JavaScript to SnappyMail. Inside this JavaScript code you could for example react on [JavaScript Events](https://github.com/the-djmaze/snappymail/tree/master/plugins#javascript-events).
 
 ### Modify the UI of SnappyMail at runtime
-SnappyMail uses templates to define how for example the `SystemDropDown` menu (see image below) has to look like. \
+SnappyMail uses templates to define how for example the `SystemDropDown` menu (see image below) has to look like: https://github.com/the-djmaze/snappymail/tree/master/snappymail/v/0.0.0/app/templates. \
 ![grafik](https://user-images.githubusercontent.com/116441962/208305562-c24c2c3f-5d4e-44b3-9676-6799dfcff801.png) \
 If your plugin needs to modify something inside this templates (for example add an additional button to the UI or modify the list of available functions inside the `SystemDropDown`) you can add JavaScript code to your plugin that modifies this template in the right moment. Detailed information on this topic can be found here: https://github.com/the-djmaze/snappymail/issues/733#issuecomment-1333725216 .
