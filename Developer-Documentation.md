@@ -49,7 +49,7 @@ You plugin class inside the `index.php` of your plugin first should declare some
 		DESCRIPTION = 'Show graphic of sender in message and messages list (supports BIMI, Gravatar and identicon, Contacts is still TODO)';
 ```
 In many cases your plugin will also need some configuration. For example the administrator could insert credentials for a database connection that your plugin needs to work properly. All these text fields, dropdown etc. are defined inside your plugin class inside `protected function configMapping(): array`. See for example [this plugin](https://github.com/the-djmaze/snappymail/blob/d1263802826013f8da0d17c8bc763c0a4aa1e1b8/plugins/ldap-mail-accounts/index.php#L56) to get an idea what you need to define inside `configMapping()`. SnappyMail will take this definitions and create a configuration dialog that is reachable inside the Extensions menu of the Admin Panel (little cogwheel beside the name of your plugin). \
-The list of available `PluginPropertyType` (text fields, dropdown boxes...) can be found [here]https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Enumerations/PluginPropertyType.php).
+The list of available `PluginPropertyType` (text fields, dropdown boxes...) can be found [here](https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Enumerations/PluginPropertyType.php).
 
 ### Hooks
 
