@@ -66,8 +66,8 @@ If in SnappyMail the hook `login.success` is executed, SnappyMail will pass an a
 Therefore the example function `myCallbackFunction` should be defined to handle one parameter `Account $oAccount` because `login.success` passes you over the object of the account that was logged on.
 
 #### Finding the best hook for your plugin
-As this documentation is under elaboration a possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.\
-Also this is the only way to make sure that your plugin is called at the moment you need.
+A possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.\
+Also, this is the only way to make sure that your plugin is called at the moment you need.
 
 ### Available hooks
 **Attention: work in progress! For a complete list see https://github.com/the-djmaze/snappymail/blob/master/plugins/README.md**
