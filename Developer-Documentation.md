@@ -96,4 +96,4 @@ Your plugin can use the function `addJs` ([definition](https://github.com/the-dj
 ### Modify the UI of SnappyMail at runtime
 SnappyMail uses templates to define how for example the `SystemDropDown` menu (see image below) has to look like. \
 ![grafik](https://user-images.githubusercontent.com/116441962/208305562-c24c2c3f-5d4e-44b3-9676-6799dfcff801.png) \
-If your plugin needs to modify something inside this templates (for example add an additional button to the UI or modify the list of available functions inside the `SystemDropDown`) you can add JavaScript code to your plugin that then adds an EventListener to react on a specific 
+If your plugin needs to modify something inside this templates (for example add an additional button to the UI or modify the list of available functions inside the `SystemDropDown`) you can add JavaScript code to your plugin that modifies this template in the right moment. Detailed information on this topic can be found here: https://github.com/the-djmaze/snappymail/issues/733#issuecomment-1333725216 .
