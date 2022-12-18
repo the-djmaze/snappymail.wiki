@@ -13,7 +13,7 @@ If you really have to log passwords you can set the parameter `bool $bSearchSecr
 ## General information
 
 Plugins extend the functionality of SnappyMail. Administrators of a SnappyMail installation can activate extensions by entering in the Admin Panel of SnappyMail -> menu "Extensions" and checking the checkbox "Enable extensions". \
-On the same menu you can find a list of plugins available for installation. This list points to the official [plugin repository of SnappyMail](https://github.com/the-djmaze/snappymail/tree/master/plugins). \
+On the same menu you can find a list of plugins available for installation. This list points to the official [plugin repository of SnappyMail](https://snappymail.eu/repository/). The source code of these plugins can be found [here](https://github.com/the-djmaze/snappymail/tree/master/plugins). \
 The source code of installed extensions is placed on your webserver inside the SnappyMail folder under `_data_/_default_/plugins/`. Therefore you can also install "non official" extensions or plugins in development by coping their code into a subfolder of this folder - keep in mind to set the correct access rights on this new files.
 
 ## PHP Plugins
