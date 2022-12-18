@@ -70,7 +70,7 @@ A possible way to find an ideal hook for your extension is to do a fulltext sear
 Also, this is the only way to make sure that your plugin is called at the moment you need.
 
 ### Available hooks
-**Attention: work in progress! For a complete list see https://github.com/the-djmaze/snappymail/blob/master/plugins/README.md**
+For a complete list of available hooks inside of SnappyMail see https://github.com/the-djmaze/snappymail/blob/master/plugins/README.md#hooks. Here we will describe some hooks to let you get an idea what in detail is described inside the README.md.
 
 #### login.credentials.step-1
 
