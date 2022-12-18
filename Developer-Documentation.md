@@ -48,7 +48,7 @@ You plugin class inside the `index.php` of your plugin first should declare some
 		LICENSE  = 'MIT',
 		DESCRIPTION = 'Show graphic of sender in message and messages list (supports BIMI, Gravatar and identicon, Contacts is still TODO)';
 ```
-
+In many cases your plugin will also need some configuration. For example the administrator could insert credentials for a database connection that your plugin needs to function. The configuration dialog 
 
 ### Hooks
 
