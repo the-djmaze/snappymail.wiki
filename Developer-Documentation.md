@@ -35,7 +35,7 @@ Hooks and therefore your registered functions of the plugin are called on multip
 ### Example of a PHP plugin
 Plugins always extend the [AbstractPlugin class](https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/AbstractPlugin.php).
 To get an idea what is possible see the [example plugin](https://github.com/the-djmaze/snappymail/blob/master/plugins/example/index.php) and the other plugins in the plugin repository. \
-You plugin class inside the `index.php` of your plugin first should declare some information about it. This info will be shown inside the Admin Panel -> Extensions Menu and lets the user know what the plugin is intended for.
+You plugin class inside the `index.php` of your plugin first should declare some information about it. This info will be shown inside the Admin Panel -> Extensions Menu and lets the user know what the plugin is intended for or if a new version of your plugin is available.
 ```
 	const
 		NAME     = 'Avatars',
