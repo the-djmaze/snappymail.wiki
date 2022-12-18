@@ -16,9 +16,7 @@ Plugins extend the functionality of SnappyMail. Administrators of a SnappyMail i
 On the same menu you can find a list of plugins available for installation. This list points to the official [plugin repository of SnappyMail](https://snappymail.eu/repository/). The source code of these plugins can be found [here](https://github.com/the-djmaze/snappymail/tree/master/plugins). \
 The source code of installed extensions is placed on your webserver inside the SnappyMail folder under `_data_/_default_/plugins/`. Therefore you can also install "non official" extensions or plugins in development by coping their code into a subfolder of this folder - keep in mind to set the correct access rights on this new files.
 
-## PHP Plugins
-
-### How SnappyMail initializes the plugins
+## How SnappyMail initializes the plugins
 
 The following shall describe how SnappyMail initializes the activated extensions. All files can be found in the SnappyMail repository under [snappymail/v/0.0.0/](https://github.com/the-djmaze/snappymail/tree/master/snappymail/v/0.0.0) and the following paths are relative to that folder.
 
@@ -32,7 +30,7 @@ The following shall describe how SnappyMail initializes the activated extensions
 Because the `Init()` function of every plugin is called by `Manager.php` inside this function each plugin can register itself to be launched (=callback function) at various points in the code of SnappyMail (=**hooks**).
 Hooks and therefore your registered functions of the plugin are called on multiple points inside the source of SnappyMail by launching the function `RunHook` of `app/libraries/RainLoop/Plugins/Manager.php`.
 
-### Example of a PHP plugin
+## Example of a plugin
 Plugins always extend the [AbstractPlugin class](https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/AbstractPlugin.php).
 To get an idea what is possible see the [example plugin](https://github.com/the-djmaze/snappymail/blob/master/plugins/example/index.php) and the other plugins in the plugin repository. \
 You plugin class inside the `index.php` of your plugin first should declare some information about it. This info will be shown inside the Admin Panel -> Extensions Menu and lets the user know what the plugin is intended for or if a new version of your plugin is available.
@@ -51,9 +49,9 @@ You plugin class inside the `index.php` of your plugin first should declare some
 In many cases your plugin will also need some configuration. For example the administrator could insert credentials for a database connection that your plugin needs to work properly. All these text fields, dropdown etc. are defined inside your plugin class inside `protected function configMapping(): array`. See for example [this plugin](https://github.com/the-djmaze/snappymail/blob/d1263802826013f8da0d17c8bc763c0a4aa1e1b8/plugins/ldap-mail-accounts/index.php#L56) to get an idea what you need to define inside `configMapping()`. SnappyMail will take this definitions and create a configuration dialog that is reachable inside the Extensions menu of the Admin Panel (little cogwheel beside the name of your plugin). \
 The list of available `PluginPropertyType` (text fields, dropdown boxes...) can be found [here](https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Enumerations/PluginPropertyType.php).
 
-### Hooks
+## Hooks
 
-#### Register your plugin to a specific hook
+### Register your plugin to a specific hook
 The `Init()` function of a plugin can register one or more functions to be called when SnappyMail hits a specific hook inside the code. This can happen for example when a user inserts his credentials, an IMAP connection was successful or a message is going to be saved.
 
 To register the function `myCallbackFunction` inside of your index.php of your extension to the hook `login.success` you have to add the following to your `Init()` function:
@@ -70,10 +68,10 @@ Therefore the example function `myCallbackFunction` should be defined to handle 
 A possible way to find an ideal hook for your extension is to do a fulltext search for the string `RunHook(` over the SnappyMail source code. This returns every active hook and his circumstances like parameters that are passed to your callback function.\
 Also, this is the only way to make sure that your plugin is called at the moment you need.
 
-### Available hooks
+## Available hooks
 For a complete list of available hooks inside of SnappyMail see https://github.com/the-djmaze/snappymail/blob/master/plugins/README.md#hooks. Here we will describe some hooks to let you get an idea what in detail is described inside the README.md.
 
-#### login.credentials.step-1
+### login.credentials.step-1
 
 Hook will run before the checks if the given username (=mail address) of a user is valid and contains a domain-part. This hook can modify the mail address before other checks are done if this is necessary.
 
@@ -82,7 +80,7 @@ Parameters passed to the plugins:
 	string &$sEmail
 ```
 
-#### login.credentials.step-2
+### login.credentials.step-2
 
 Hook will run after the checks described in [login.credentials.step-1](#logincredentialsstep-1) when also the password of the users who tries to log in is available.
 
@@ -92,9 +90,4 @@ Parameters passed to the plugins:
 	string &$sPassword
 ```
 
-## JavaScript Plugins
-
-### Example of a JavaScript PluginPopupView class
-TBD:
-* insert example here / link to example plugin?
-* description of functions of a plugin that extends rl.pluginPopupView
+## JavaScript inside your plugin
