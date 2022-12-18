@@ -36,6 +36,19 @@ Hooks and therefore your registered functions of the plugin are called on multip
 Plugins always extend the [AbstractPlugin class](https://github.com/the-djmaze/snappymail/blob/master/snappymail/v/0.0.0/app/libraries/RainLoop/Plugins/AbstractPlugin.php).
 To get an idea what is possible see the [example plugin](https://github.com/the-djmaze/snappymail/blob/master/plugins/example/index.php) and the other plugins in the plugin repository. \
 You plugin class inside the `index.php` of your plugin first should declare some information about it. This info will be shown inside the Admin Panel -> Extensions Menu and lets the user know what the plugin is intended for.
+```
+	const
+		NAME     = 'Avatars',
+		AUTHOR   = 'SnappyMail',
+		URL      = 'https://snappymail.eu/',
+		VERSION  = '1.5',
+		RELEASE  = '2022-12-15',
+		REQUIRED = '2.23.0',
+		CATEGORY = 'Contacts',
+		LICENSE  = 'MIT',
+		DESCRIPTION = 'Show graphic of sender in message and messages list (supports BIMI, Gravatar and identicon, Contacts is still TODO)';
+```
+
 
 ### Hooks
 
