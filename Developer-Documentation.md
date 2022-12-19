@@ -10,7 +10,7 @@ Developers should additionally know that the logs normally do not contain passwo
 If you really have to log passwords you can set the parameter `bool $bSearchSecretWords` of the function `Logger::Write` to `false` or modify the configuration of SnappyMail by changing the switch `hide_passwords` inside of `application.ini`.
 
 ## SnappyMail front-end
-The current front-end of SnappyMail is written in KnockoutJS and communicates with the back-end by JSON-format data.
+The current front-end of SnappyMail is written in KnockoutJS and communicates with the back-end by JSON-format data. SnappyMail tries to render the most on the clients side to reduce server load on big installations. More details on why at the moment KnockoutJS is used can be read [here](https://github.com/the-djmaze/snappymail/issues/441#issuecomment-1159723815).
 
 # The SnappyMail Extensions System (Plugins)
 ## General information
