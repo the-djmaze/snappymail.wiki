@@ -1,4 +1,4 @@
-SnappyMail does support custom themes.
+SnappyMail does support custom CSS themes.
 
 The place where the theme should be is `[root]/themes` where `[root]` is the root of your SnappyMail installation.
 
@@ -15,7 +15,9 @@ You can also use images like:
 ```
 And store the image as `[root]/themes/[themename]/images/background.jpg`
 
-### Notice
+Every other modification of the SnappyMail UI that can't be done in CSS has to be realized with a plugin. Plugins allow you for example to inject JS Code at the right time. Have a look at the [Developer Documentation](https://github.com/the-djmaze/snappymail/wiki/Developer-Documentation#javascript-inside-your-plugin) for more information about this topic.
+
+### Caching
 Because SnappyMail caches your images and stylesheet, you need to clear up caches to be able to see changes immediately after editing `styles.css` as well as any other resources of your custom theme.
 Example if you are using apache:
 ```bash
