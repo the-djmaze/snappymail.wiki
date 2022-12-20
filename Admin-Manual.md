@@ -1,6 +1,10 @@
 # What SnappyMail is and what not
 SnappyMail is a web-based email client you can use to access your mails on an IMAP server and send mails using an SMTP server. You can also filter your mails using SIEVE rules (for example an automatic vacation responder) if the mail server you use supports this. \
-As you can see SnappyMail relies on mail servers to work - it does not bring an own IMAP / SMTP server with it nor will it be able to cache your mails.
+As you can see SnappyMail relies on mail servers to work - it does not bring an own IMAP / SMTP server with it nor will it be able to cache your mails.\
+By configuring multiple domains in the admin panel you can enable the users of SnappyMail to retrieve their mails directly from different IMAP servers inside one web-based mail client.
+
+SnappyMail has **no user management** where you can manage the users of SnappyMail. Because SnappyMail only acts as a mail client, the users need valid login credentials to authenticate against the IMAP server of their mail domain (like @example.com). If a user was able to authenticate SnappyMail will show his mails inside its user interface.\
+While this is fine when you're using your own (or a company) mail server, this would maybe create problems when you configure SnappyMail to connect to IMAP servers for mail addresses like `*@gmail.com` because everyone could use your SnappyMail installation to retrieve his mails from Gmail. Therefore in the configuration of SnappyMail you can whitelist only some mail addresses to retrieve their mails through SnappyMail.
 
 If you experience **slow performance** inside of SnappyMail keep in mind that SnappyMail only interacts with the servers you defined inside the "Domain" configuration. Specially on large mailboxes the speed of the IMAP server is important and if it uses good indexes. \
 As you can see very often performance problems lay on the server side but you can fine tune SnappyMail with various settings to disable specific capabilities that cause slowdowns on some servers or set limits for the number of mails that gets fetched. We will see this options in the following menus.
