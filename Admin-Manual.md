@@ -4,7 +4,7 @@ As you can see SnappyMail relies on mail servers to work - it does not bring an 
 \
 💡 If you experience slow performance inside of SnappyMail keep in mind that SnappyMail only interacts with the servers you defined inside the "Domain" configuration. 
 
-# The data directory of SnappyMail
+# Structure of the data directory
 TBD: description of folders and files inside the data directory of SnappyMail.
 
 # The SnappyMail Admin Panel
