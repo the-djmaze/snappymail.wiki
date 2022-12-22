@@ -1,4 +1,7 @@
 # General overview about SnappyMail
+
+⚠ Please note that this documentation is not complete yet - any help is appreciated. ⚠
+
 ## History of SnappyMail
 
 SnappyMail is a fork of the [RainLoop Webmail Project](https://github.com/RainLoop/rainloop-webmail). RainLoop was initially  written by Timur Usenko who worked at the company AfterLogic and who wrote the MailSo library. In RainLoop and SnappyMail MailSo is used to handle the main part of the IMAP communication.
