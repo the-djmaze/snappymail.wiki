@@ -21,7 +21,11 @@ After installing SnappyMail you can use the URL `https://example.com/?admin` to 
 ## Menu "General"
 ## Menu "Domains"
 When a user logs in with the username "[firstname@domain.tld](mailto:firstname@domain.tld)", then SnappyMail should know how to connect to the IMAP & SMTP server of domain.tld. In the "Domains" section you can setup this IMAP/SMTP/SIEVE settings to use for different domains.
-After opening this menu you will see a list of already configured domains. 
+
+![grafik](https://user-images.githubusercontent.com/116441962/209198978-3f005f04-65eb-4096-9512-a99dd977cebb.png)
+
+After opening this menu you will see a list of already configured domains. By clicking on the name of one entry you can open the configuration dialog for this domain. Beside the name of the domain you have also a garbage can symbol to delete a complete domain entry and a checkbox to disable domain settings temporarily. \
+If you don't have any domain configured yet, you can click on `+ Add Domain` to create a new domain configuration.
 
 ## Menu "Login"
 ## Menu "Branding"
