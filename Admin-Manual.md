@@ -40,6 +40,16 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 | Port      | The port to use to connect to your IMAP server e.g. `993`|
 | Use short login | Let the user login for example with `bob@example.com` but use only `bob` as username to authenticate at the IMAP server. See also the important information in #menu-login when you need to use this setting|
 
+### SMTP settings
+
+| Fieldname | Description |
+|---        |---          |
+
+### SIEVE settings
+
+| Fieldname | Description |
+|---        |---          |
+
 ## Menu "Login"
 ### Default domain
 You can setup one domain that is automatically added to the username when the user tries to login by using a incomplete mail address (e.g. `example.com`). If for example only the username `bob` is passed to SnappyMail it would autocomplete the username to `bob@example.com`.
