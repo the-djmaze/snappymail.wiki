@@ -27,6 +27,21 @@ When a user logs in with the username "[firstname@domain.tld](mailto:firstname@d
 After opening this menu you will see a list of already configured domains. By clicking on the name of one entry you can open the configuration dialog for this domain. Beside the name of the domain you have also a garbage can symbol to delete a complete domain entry and a checkbox to disable domain settings temporarily. \
 If you don't have any domain configured yet, you can click on `+ Add Domain` to create a new domain configuration.
 
+**TODO: insert updated image of settings dialog here**
+![grafik](https://user-images.githubusercontent.com/116441962/209200252-8278d7a6-8064-4a33-9754-2074e66284eb.png)
+
+In this dialog you first need to insert into the `Name` input box the domain-part of the mail addresses you're going to use for logging in at SnappyMail. Inserting `example.com` here will allow every user with a mail address at `example.com` to check his mails (you can limit the list of allowed users afterwards).
+
+### IMAP settings
+| Fieldname | Description |
+|---        |---          |
+| Server    | The hostname of your IMAP server e.g. `imap.example.com`|
+| Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
+| Port      | The port to use to connect to your IMAP server e.g. `993`|
+| Use short login | Let the user login for example with `bob@example.com` but use only `bob` as username to authenticate at the IMAP server. See  |
+
+### 
+
 ## Menu "Login"
 ## Menu "Branding"
 ## Menu "Contacts"
