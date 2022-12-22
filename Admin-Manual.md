@@ -38,11 +38,14 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 | Server    | The hostname of your IMAP server e.g. `imap.example.com`|
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
 | Port      | The port to use to connect to your IMAP server e.g. `993`|
-| Use short login | Let the user login for example with `bob@example.com` but use only `bob` as username to authenticate at the IMAP server. See  |
-
-### 
+| Use short login | Let the user login for example with `bob@example.com` but use only `bob` as username to authenticate at the IMAP server. See also the important information in #menu-login when you need to use this setting|
 
 ## Menu "Login"
+### Default domain
+You can setup one domain that is automatically added to the username when the user tries to login by using a incomplete mail address (e.g. `example.com`). If for example only the username `bob` is passed to SnappyMail it would autocomplete the username to `bob@example.com`.
+
+💡 If your IMAP server only accepts usernames without a domain (for example the ldap username of your user) the automatic addition of the "default domain" would block your users from logging in to your IMAP server - but on the other side it is needed by SnappyMail to determine the server settings to use. In such a case you must configure SnappyMail to strip off the domain part before sending the credentials to your IMAP server. This is done by entering to the SnappyMail Admin Panel -> Domains -> clicking on your default domain -> flagging the checkbox "Use short login" under IMAP and SMTP.
+
 ## Menu "Branding"
 ## Menu "Contacts"
 ## Menu "Security"
