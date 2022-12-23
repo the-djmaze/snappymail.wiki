@@ -61,8 +61,16 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 
 ### SIEVE settings
 
+SIEVE scripts enable you to filter incoming mails by different rules. One of the most common uses for this filters is the vacation auto responder. After activating and configuring this section your users can define autonomously the filters they would like to enable in their preferences of SnappyMail.
+Your server has to support the "ManageSieve" protocol and must offer a service to manage the filters (for example at port 4190).
+
 | Fieldname | Description |
 |---        |---          |
+| Allow sieve scripts | Check this box to enable the filtering of incoming mails |
+| Server    | The hostname of your SIEVE server e.g. `imap.example.com`|
+| Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
+| Port      | The port to use to connect to your SIEVE server e.g. `4190`|
+| Timeout   | Time to wait for a response from your SIEVE server |
 
 ## Menu "Login"
 ### Default domain
