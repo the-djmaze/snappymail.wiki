@@ -43,7 +43,7 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 | Require verification of SSL certificate | Verify the certificate used by the IMAP server |
 | Allow self signed certificates | Normally a connection to a server with self signed certificates is not allowed - check this box if your server is using a self signed certificate |
 | Disable capabilities | SnappyMail uses various IMAP capabilities defined in various RFC (e.g. SORT, LIST...). In this section you can disable some IMAP functions when you're expiring problems or slowdowns retrieving your mails from the IMAP server. This clearly has side effects on how SnappyMail behaves but gives you more control. |
-| Limits    | For speeding up loading very big mailboxes or other special situations you can define the 
+| Limits    | For speeding up loading very big mailboxes or other special situations you can define a limit of mails that gets loaded from the server |
 
 ### SMTP settings
 
