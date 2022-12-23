@@ -38,7 +38,7 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 | Server    | The hostname of your IMAP server e.g. `imap.example.com`|
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
 | Port      | The port to use to connect to your IMAP server e.g. `993`|
-| Timeout   | Time to wait for a response of your IMAP server |
+| Timeout   | Time to wait for a response from your IMAP server |
 | Use short login | Let the user login for example with `bob@example.com` but use only `bob` as username to authenticate at the IMAP server. See also the important information in #menu-login when you need to use this setting|
 | Require verification of SSL certificate | Verify the certificate used by the IMAP server |
 | Allow self signed certificates | Normally a connection to a server with self signed certificates is not allowed - check this box if your server is using a self signed certificate |
@@ -49,6 +49,10 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 
 | Fieldname | Description |
 |---        |---          |
+| Server    | The hostname of your SMTP server e.g. `smtp.example.com`|
+| Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
+| Port      | The port to use to connect to your SMTP server e.g. `587`|
+| Timeout   | Time to wait for a response from your SMTP server |
 
 ### SIEVE settings
 
