@@ -57,7 +57,7 @@ The different options available will be described in the following sections. Aft
 | Timeout   | Time to wait for a response from your SMTP server |
 | Use short login | Let the user login for example with `bob@example.com` at SnappyMail but use only `bob` as username to authenticate at the SMTP server |
 | Use authentication | Uncheck this box if your SMTP server don't asks for authentication when sending an email |
-| Use login as sender | |
+| Use login as sender | When checked the `Sender` header inside the mail will be set to the login of the SnappyMail user also when the user sends a mail from an other identity (= `From` header). Example: Login as `john@example.com`. Send mail with identity `jane@example.com`. When this checkbox is checked `Sender: john@example.com` and `From: jane@example.com`. [More info](https://stackoverflow.com/questions/4367358/whats-the-difference-between-sender-from-and-return-path) |
 | Require verification of SSL certificate | Verify the certificate used by the SMTP server |
 | Allow self signed certificates | Normally a connection to a server with self signed certificates is not allowed - check this box if your server is using a self signed certificate |
 
