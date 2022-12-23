@@ -32,6 +32,8 @@ If you don't have any domain configured yet, you can click on `+ Add Domain` to 
 
 In this dialog you first need to insert into the `Name` input box the domain-part of the mail addresses you're going to use for logging in at SnappyMail. Inserting `example.com` here will allow every user with a mail address at `example.com` to check his mails (you can limit the list of allowed users afterwards).
 
+The different options available will be described in the following sections. After configuring everything you can test the connection to the servers you defined by clicking on the `Test` Button. You will be asked for credentials that SnappyMail should use when trying to connect to the IMAP, SMTP and SIEVE server you eventually defined. If everything works you can save your settings by clicking the `+ Add` Button.
+
 ### IMAP settings
 | Fieldname | Description |
 |---        |---          |
