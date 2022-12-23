@@ -39,10 +39,10 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
 | Port      | The port to use to connect to your IMAP server e.g. `993`|
 | Timeout   | Time to wait for a response from your IMAP server |
-| Use short login | Let the user login for example with `bob@example.com` but use only `bob` as username to authenticate at the IMAP server. See also the important information in #menu-login when you need to use this setting|
+| Use short login | Let the user login for example with `bob@example.com` at SnappyMail but use only `bob` as username to authenticate at the IMAP server. See also the important information in #menu-login when you need to use this setting |
 | Require verification of SSL certificate | Verify the certificate used by the IMAP server |
 | Allow self signed certificates | Normally a connection to a server with self signed certificates is not allowed - check this box if your server is using a self signed certificate |
-| Disable capabilities | SnappyMail uses various IMAP capabilities defined in various RFC (e.g. SORT, LIST...). In this section you can disable some IMAP functions when you're expiring problems or slowdowns retrieving your mails from the IMAP server. This clearly has side effects on how SnappyMail behaves but gives you more control. |
+| Disable capabilities | SnappyMail uses various IMAP capabilities defined in various RFC (e.g. SORT, LIST...). In this section you can disable some IMAP functions when you're expiring problems or slowdowns retrieving your mails from the IMAP server. This clearly has side effects on how SnappyMail behaves but gives you more control |
 | Limits    | For speeding up loading very big mailboxes or other special situations you can define a limit of mails that gets loaded from the server |
 
 ### SMTP settings
@@ -53,6 +53,9 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
 | Port      | The port to use to connect to your SMTP server e.g. `587`|
 | Timeout   | Time to wait for a response from your SMTP server |
+| Use short login | Let the user login for example with `bob@example.com` at SnappyMail but use only `bob` as username to authenticate at the SMTP server. |
+| Use authentication | Uncheck this box if your SMTP server don't asks for authentication when sending an email |
+| 
 
 ### SIEVE settings
 
