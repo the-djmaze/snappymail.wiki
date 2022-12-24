@@ -26,16 +26,16 @@ Also, if your admin password is to weak, a warning will be displayed. You can ch
 
 | Fieldname | Description |
 |---        |---          |
-| Language  | The predefined language of the SnappyMail user interface. Users can (if you allow this in the following settings) change this  to their preferences. Changing this setting in a second moment will change the user language of all users that have not modified their language |
+| Language  | The predefined language of the SnappyMail user interface. Users can (if you allow this in the following settings) change this  to their preferences. Changing this setting in a second moment will change the interface language of all users that have not modified their language |
 | Language (admin) | The language of the SnappyMail admin panel |
-| Theme     | The theme / skin to use when a user opens SnappyMail. Users can (if you allow this in the following settings) change this to their preferences |
+| Theme     | The theme / skin to use when a user opens SnappyMail. Users can (if you allow this in the following settings) change this to their preferences. Changing this setting in a second moment will change the interface theme of all users that have not modified their theme |
 | Allow language selection on settings screen | Allow the user to choose his preferred interface language inside the settings dialog |
 | Allow theme selection on settings screen | Allow the user to choose his preferred theme inside the settings dialog |
-| Allow background selection on settings screen | |
+| Allow background selection on settings screen | Allow the user to choose his preferred background inside the settings dialog. For design and performance reasons, when the width of the screen is less then `1000px`, the background image is not loaded and a color is shown instead |
 | Show thumbnails (attachments) | |
-| Attachment size limit | |
-| Allow additional accounts | |
-| Allow multiple identities | |
+| Attachment size limit | Here you can configure the maximum size of attachments the user will be able to send. This value can't be bigger than the setting inside your PHP configuration `php.ini` |
+| Allow additional accounts | Allow the user to add additional mail accounts to his main account he used to log in at SnappyMail. A requirement for those additional mail accounts is a valid configuration of the domain inside [Menu "Domains"](#menu-domains) |
+| Allow multiple identities | Allow the user to connect additional identities to his mail account. Identities can change the sender mail address, sender name and signature to be used when sending a mail |
 
 ## Menu "Domains"
 When a user logs in with the username `firstname@domain.tld`, then SnappyMail should know how to connect to the IMAP & SMTP server of domain.tld. In the "Domains" section you can setup this IMAP/SMTP/SIEVE settings to use for different domains.
