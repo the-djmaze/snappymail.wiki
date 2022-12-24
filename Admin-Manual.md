@@ -24,7 +24,7 @@ When a user logs in with the username `firstname@domain.tld`, then SnappyMail sh
 
 ![grafik](https://user-images.githubusercontent.com/116441962/209198978-3f005f04-65eb-4096-9512-a99dd977cebb.png)
 
-After opening this menu you will see a list of already configured domains. By clicking on the name of one entry you can open the configuration dialog for this domain. Beside the name of the domain you have also a garbage can symbol to delete a complete domain entry and a checkbox to disable domain settings temporarily. \
+After opening this menu you will see a list of already configured domains and aliases. By clicking on the name of one entry you can open the configuration dialog for this domain. Beside the name of the domain you have also a garbage can symbol to delete a complete domain entry and a checkbox to disable domain settings temporarily. \
 If you don't have any domain configured yet, you can click on `+ Add Domain` to create a new domain configuration.
 
 ### Add Domain
@@ -76,7 +76,11 @@ Your server has to support the "ManageSieve" protocol and must offer a service t
 | Timeout   | Time to wait for a response from your SIEVE server |
 
 ### Add Alias
-** TODO: Add image and description **
+**TODO: Add image and description**
+
+### Testing your configuration
+Underneath the list of configured domains you find a textbox that can be used to test your configuration. If you insert a username here, SnappyMail will simulate what would happen if this user will try to login. Afterwards it will show you a message box with the domain that SnappyMail identified to be connected with that username.\
+This function is especially useful in situations where multiple domains are defined and users are going to login without a complete email address (e.g. when using an integration like the Nextcloud SnappyMail integration with auto-login).
 
 ## Menu "Login"
 ### Default domain
