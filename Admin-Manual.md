@@ -93,7 +93,7 @@ You can setup one domain that is automatically added to the username when the us
 | Fieldname | Description |
 |---        |---          |
 | Try to determine user domain | |
-| Allow language selection on login screen | |
+| Allow language selection on login screen | Enables or disables the manual language selection on the login page |
 | Try to determine user language | |
 
 
