@@ -19,6 +19,24 @@ TBD: description of folders and files inside the data directory of SnappyMail.
 After installing SnappyMail you can use the URL `https://example.com/?admin` to access the Admin Panel of SnappyMail.
 
 ## Menu "General"
+In this menu you can preset some settings for all SnappyMail users and can also choose if the user will be able to change them.
+
+💡 When accessing this menu, your installation will be automatically checked if the `data` folder is accessible from the internet. If this is true, a warning will displayed with [instructions](https://github.com/the-djmaze/snappymail/wiki/Installation-instructions#secure-data-folder) how this problem can be solved. \
+Also, if your admin password is to weak, a warning will be displayed. You can choose a better password and activate two factor authentication in [Menu "Security"](#menu-security)
+
+| Fieldname | Description |
+|---        |---          |
+| Language  | |
+| Language (admin) | |
+| Theme     | |
+| Allow language selection on settings screen | |
+| Allow theme selection on settings screen | |
+| Allow background selection on settings screen | |
+| Show thumbnails (attachments) | |
+| Attachment size limit | |
+| Allow additional accounts | |
+| Allow multiple identities | |
+
 ## Menu "Domains"
 When a user logs in with the username `firstname@domain.tld`, then SnappyMail should know how to connect to the IMAP & SMTP server of domain.tld. In the "Domains" section you can setup this IMAP/SMTP/SIEVE settings to use for different domains.
 
@@ -42,7 +60,7 @@ The different options available will be described in the following sections. Aft
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
 | Port      | The port to use to connect to your IMAP server e.g. `993`|
 | Timeout   | Time to wait for a response from your IMAP server |
-| Use short login | Let the user login for example with `bob@example.com` at SnappyMail but use only `bob` as username to authenticate at the IMAP server. See also the important information in [Menu Login](#menu-login) when you need to use this setting |
+| Use short login | Let the user login for example with `bob@example.com` at SnappyMail but use only `bob` as username to authenticate at the IMAP server. See also the important information in [Menu "Login"](#menu-login) when you need to use this setting |
 | Require verification of SSL certificate | Verify the certificate used by the IMAP server |
 | Allow self signed certificates | Normally a connection to a server with self signed certificates is not allowed - check this box if your server is using a self signed certificate |
 | Disable capabilities | SnappyMail uses various IMAP capabilities defined in various RFC (e.g. SORT, LIST...). In this section you can disable some IMAP functions when you're expiring problems or slowdowns retrieving your mails from the IMAP server. This clearly has side effects on how SnappyMail behaves but gives you more control |
