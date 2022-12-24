@@ -32,7 +32,7 @@ Also, if your admin password is to weak, a warning will be displayed. You can ch
 | Allow language selection on settings screen | Allow the user to choose his preferred interface language inside the settings dialog |
 | Allow theme selection on settings screen | Allow the user to choose his preferred theme inside the settings dialog |
 | Allow background selection on settings screen | Allow the user to choose his preferred background inside the settings dialog. For design and performance reasons, when the width of the screen is less then `1000px`, the background image is not loaded and a color is shown instead |
-| Show thumbnails (attachments) | |
+| Show thumbnails (attachments) | When active SnappyMail will generate a preview thumbnail for some attachment file types |
 | Attachment size limit | Here you can configure the maximum size of attachments the user will be able to send. This value can't be bigger than the setting inside your PHP configuration `php.ini` |
 | Allow additional accounts | Allow the user to add additional mail accounts to his main account he used to log in at SnappyMail. A requirement for those additional mail accounts is a valid configuration of the domain inside [Menu "Domains"](#menu-domains) |
 | Allow multiple identities | Allow the user to connect additional identities to his mail account. Identities can change the sender mail address, sender name and signature to be used when sending a mail |
