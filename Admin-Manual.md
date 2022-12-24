@@ -88,6 +88,15 @@ You can setup one domain that is automatically added to the username when the us
 
 💡 If your IMAP server only accepts usernames without a domain (for example the ldap username of your user) the automatic addition of the "default domain" would block your users from logging in to your IMAP server - but on the other side it is needed by SnappyMail to determine the server settings to use. In such a case you must configure SnappyMail to strip off the domain part before sending the credentials to your IMAP server. This is done by entering to the SnappyMail Admin Panel -> Domains -> clicking on your default domain -> flagging the checkbox "Use short login" under IMAP and SMTP.
 
+### Additional settings
+
+| Fieldname | Description |
+|---        |---          |
+| Try to determine user domain | |
+| Allow language selection on login screen | |
+| Try to determine user language | |
+
+
 ## Menu "Branding"
 ## Menu "Contacts"
 ## Menu "Security"
