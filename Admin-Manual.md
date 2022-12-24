@@ -27,6 +27,7 @@ When a user logs in with the username `firstname@domain.tld`, then SnappyMail sh
 After opening this menu you will see a list of already configured domains. By clicking on the name of one entry you can open the configuration dialog for this domain. Beside the name of the domain you have also a garbage can symbol to delete a complete domain entry and a checkbox to disable domain settings temporarily. \
 If you don't have any domain configured yet, you can click on `+ Add Domain` to create a new domain configuration.
 
+### Add Domain
 **TODO: insert updated image of settings dialog here**
 ![grafik](https://user-images.githubusercontent.com/116441962/209200252-8278d7a6-8064-4a33-9754-2074e66284eb.png)
 
@@ -34,7 +35,7 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 
 The different options available will be described in the following sections. After configuring everything you can test the connection to the servers you defined by clicking on the `Test` Button. You will be asked for credentials that SnappyMail should use when trying to connect to the IMAP, SMTP and SIEVE server you eventually defined. If everything works you can save your settings by clicking the `+ Add` Button.
 
-### IMAP settings
+#### IMAP settings
 | Fieldname | Description |
 |---        |---          |
 | Server    | The hostname of your IMAP server e.g. `imap.example.com`|
@@ -47,7 +48,7 @@ The different options available will be described in the following sections. Aft
 | Disable capabilities | SnappyMail uses various IMAP capabilities defined in various RFC (e.g. SORT, LIST...). In this section you can disable some IMAP functions when you're expiring problems or slowdowns retrieving your mails from the IMAP server. This clearly has side effects on how SnappyMail behaves but gives you more control |
 | Limits    | For speeding up loading very big mailboxes or other special situations you can define a limit of mails that gets loaded from the server. When the message count inside a folder is bigger than the value configured here the system will not cache UID or use SORT for messages. Instead it will just fetch a range of messages based on index. This is faster but disables features like: threads, sort by date/size/subject |
 
-### SMTP settings
+#### SMTP settings
 
 | Fieldname | Description |
 |---        |---          |
@@ -61,7 +62,7 @@ The different options available will be described in the following sections. Aft
 | Require verification of SSL certificate | Verify the certificate used by the SMTP server |
 | Allow self signed certificates | Normally a connection to a server with self signed certificates is not allowed - check this box if your server is using a self signed certificate |
 
-### SIEVE settings
+#### SIEVE settings
 
 SIEVE scripts enable you to filter incoming mails by different rules. One of the most common uses for this filters is the vacation auto responder. After activating and configuring this section your users can define autonomously the filters they would like to enable in their preferences of SnappyMail.
 Your server has to support the "ManageSieve" protocol and must offer a service to manage the filters (for example at port 4190).
@@ -73,6 +74,9 @@ Your server has to support the "ManageSieve" protocol and must offer a service t
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
 | Port      | The port to use to connect to your SIEVE server e.g. `4190`|
 | Timeout   | Time to wait for a response from your SIEVE server |
+
+### Add Alias
+** TODO: Add image and description **
 
 ## Menu "Login"
 ### Default domain
