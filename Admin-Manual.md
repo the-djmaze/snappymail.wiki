@@ -22,15 +22,15 @@ After installing SnappyMail you can use the URL `https://example.com/?admin` to 
 In this menu you can preset some settings for all SnappyMail users and can also choose if the user will be able to change them.
 
 💡 When accessing this menu, your installation will be automatically checked if the `data` folder is accessible from the internet. If this is true, a warning will displayed with [instructions](https://github.com/the-djmaze/snappymail/wiki/Installation-instructions#secure-data-folder) how this problem can be solved. \
-Also, if your admin password is to weak, a warning will be displayed. You can choose a better password and activate two factor authentication in [Menu "Security"](#menu-security)
+Also, if your admin password is to weak, a warning will be displayed. You can choose a better password and activate two factor authentication in [Menu "Security"](#menu-security).
 
 | Fieldname | Description |
 |---        |---          |
-| Language  | |
-| Language (admin) | |
-| Theme     | |
-| Allow language selection on settings screen | |
-| Allow theme selection on settings screen | |
+| Language  | The predefined language of the SnappyMail user interface. Users can (if you allow this in the following settings) change this  to their preferences. Changing this setting in a second moment will change the user language of all users that have not modified their language |
+| Language (admin) | The language of the SnappyMail admin panel |
+| Theme     | The theme / skin to use when a user opens SnappyMail. Users can (if you allow this in the following settings) change this to their preferences |
+| Allow language selection on settings screen | Allow the user to choose his preferred interface language inside the settings dialog |
+| Allow theme selection on settings screen | Allow the user to choose his preferred theme inside the settings dialog |
 | Allow background selection on settings screen | |
 | Show thumbnails (attachments) | |
 | Attachment size limit | |
