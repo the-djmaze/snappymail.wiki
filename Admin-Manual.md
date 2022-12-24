@@ -92,9 +92,9 @@ You can setup one domain that is automatically added to the username when the us
 
 | Fieldname | Description |
 |---        |---          |
-| Try to determine user domain | |
+| Try to determine user domain | When enabled **and** when the user does not use a complete mail address to login, SnappyMail tries to determine the domain to use by looking up the `HTTP_HOST` the browser of the user has sent |
 | Allow language selection on login screen | Enables or disables the manual language selection on the login page |
-| Try to determine user language | |
+| Try to determine user language | When the manual language selection is active, try to determine the language of the user sent by his browser |
 
 
 ## Menu "Branding"
