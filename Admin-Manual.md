@@ -138,7 +138,15 @@ With SnappyMail your users can manage their contacts in an address book accessib
 |---              |---          |
 | Enable contacts | Enables or disables the address book functionality for the users |
 | Allow contacts sync (with external CardDAV server) | When active, the SnappyMail user can setup a connection to an external CardDAV server inside his personal settings. SnappyMail will then synchronize the SnappyMail address book of the user with the address book on the CardDAV server (therefore the contacts from the external server will be imported into the local address book of SnappyMail). |
-| 
+
+### Storage configuration
+
+💡 The availability of the following settings depends on the database type. 
+
+| Name of setting | Description |
+|---              |---          |
+| Type            | Choose the database type you would like to use to save the contacts |
+| DSN             | `Data Source Name` of your database. This string tells SnappyMail where the database to use for saving the address books is located. Example: `mysql:host=127.0.0.1;port=3306;dbname=snappymail` |
 
 ## Menu "Security"
 ## Menu "Extensions"
