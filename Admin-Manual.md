@@ -129,10 +129,10 @@ In this menu you can change some texts shown on the user interface.
 With SnappyMail your users can manage their contacts in an address book accessible by the symbol beside the "New message" button.
 ![grafik](https://user-images.githubusercontent.com/116441962/209465428-eec613ea-d628-4113-ba76-e12116364af5.png)
 
-💡 The prerequisite to use the address book functionality of SnappyMail is that on your server is installed a database driver for one of the following databases:
+💡 The prerequisite to use the address book functionality of SnappyMail is that on your server is installed a database driver (PDO extension) for one of the following databases:
 - MySQL
 - PostgreSQL
-- SQLite
+- SQLite. The use of SQLite is not recommended with a large number of active users. 
 
 | Name of setting | Description |
 |---              |---          |
@@ -147,6 +147,12 @@ With SnappyMail your users can manage their contacts in an address book accessib
 |---              |---          |
 | Type            | Choose the database type you would like to use to save the contacts |
 | DSN             | `Data Source Name` of your database. This string tells SnappyMail where the database to use for saving the address books is located. Example: `mysql:host=127.0.0.1;port=3306;dbname=snappymail` |
+| User            | Username to use when connecting to the DB |
+| Password        | Password to use when connecting to the DB |
+
+After setting up everything you can check the correctness of your DB settings with the `Test` button.
+
+💡 Inside the database SnappyMail connects the contact entries of a single user with his username. Keep this in mind when you're experimenting with different login extensions / plugins: if your users first log in with `user@example.com` and create some contacts these addresses are connected to `user@example.com`. If you later change the username of the users to something like `user` (e.g. when using ldap authentication or Nextcloud autologin) the same user that now will login with `user` will not see his contacts saved before with username `user@example.com`. You will have to update the database tables in this case to substitute `user@example.com` with `user`.
 
 ## Menu "Security"
 ## Menu "Extensions"
