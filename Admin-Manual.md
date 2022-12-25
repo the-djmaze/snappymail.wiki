@@ -155,6 +155,18 @@ After setting up everything you can check the correctness of your DB settings wi
 💡 Inside the database SnappyMail connects the contact entries of a single user with his username. Keep this in mind when you're experimenting with different login extensions / plugins: if your users first log in with `user@example.com` and create some contacts these addresses are connected to `user@example.com`. If you later change the username of the users to something like `user` (e.g. when using ldap authentication or Nextcloud autologin) the same user that now will login with `user` will not see his contacts saved before with username `user@example.com`. You will have to update the database tables in this case to substitute `user@example.com` with `user`.
 
 ## Menu "Security"
+
+| Name of setting | Description |
+|---              |---          |
+| Use local proxy for external images | **TODO** |
+| Allow OpenPGP   | **TODO** |
+| Require verification of SSL certificate | **TODO** |
+| Allow self signed certificates | **TODO** |
+
+### Admin Panel Access Credentials
+In this section you can change your admin password inserting the actual password and by repeating the new password twice.
+**TODO: add description for TOTP**
+
 ## Menu "Extensions" (Plugins)
 Plugins extend the functionality of SnappyMail. Administrators can activate extensions by checking the checkbox "Enable extensions" inside this menu. For more details how extensions work please see the [developer documentation](https://github.com/the-djmaze/snappymail/wiki/Developer-Documentation#the-snappymail-extensions-system-plugins).
 
