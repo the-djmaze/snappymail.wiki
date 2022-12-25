@@ -24,7 +24,7 @@ In this menu you can preset some settings for all SnappyMail users and can also 
 💡 When accessing this menu, your installation will be automatically checked if the `data` folder is accessible from the internet. If this is true, a warning will displayed with [instructions](https://github.com/the-djmaze/snappymail/wiki/Installation-instructions#secure-data-folder) how this problem can be solved. \
 Also, if your admin password is to weak, a warning will be displayed. You can choose a better password and activate two factor authentication in [Menu "Security"](#menu-security).
 
-| Fieldname | Description |
+| Name of setting | Description |
 |---        |---          |
 | Language  | The predefined language of the SnappyMail user interface. Users can (if you allow this in the following settings) change this  to their preferences. Changing this setting in a second moment will change the interface language of all users that have not modified their language |
 | Language (admin) | The language of the SnappyMail admin panel |
@@ -54,7 +54,7 @@ In this dialog you first need to insert into the `Name` input box the domain-par
 The different options available will be described in the following sections. After configuring everything you can test the connection to the servers you defined by clicking on the `Test` Button. You will be asked for credentials that SnappyMail should use when trying to connect to the IMAP, SMTP and SIEVE server you eventually defined. If everything works you can save your settings by clicking the `+ Add` Button.
 
 #### IMAP settings
-| Fieldname | Description |
+| Name of setting | Description |
 |---        |---          |
 | Server    | The hostname of your IMAP server e.g. `imap.example.com`|
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
@@ -68,7 +68,7 @@ The different options available will be described in the following sections. Aft
 
 #### SMTP settings
 
-| Fieldname | Description |
+| Name of setting | Description |
 |---        |---          |
 | Server    | The hostname of your SMTP server e.g. `smtp.example.com`|
 | Secure    | Setting on how the connection to the server has to be secured e.g. `SSL/TLS`|
@@ -85,7 +85,7 @@ The different options available will be described in the following sections. Aft
 SIEVE scripts enable you to filter incoming mails by different rules. One of the most common uses for this filters is the vacation auto responder. After activating and configuring this section your users can define autonomously the filters they would like to enable in their preferences of SnappyMail.
 Your server has to support the "ManageSieve" protocol and must offer a service to manage the filters (for example at port 4190).
 
-| Fieldname | Description |
+| Name of setting | Description |
 |---        |---          |
 | Allow sieve scripts | Check this box to enable the filtering of incoming mails |
 | Server    | The hostname of your SIEVE server e.g. `imap.example.com`|
@@ -108,14 +108,23 @@ You can setup one domain that is automatically added to the username when the us
 
 ### Additional settings
 
-| Fieldname | Description |
+| Name of setting | Description |
 |---        |---          |
 | Try to determine user domain | When enabled **and** when the user does not use a complete mail address to login, SnappyMail tries to determine the domain to use by looking up the `HTTP_HOST` the browser of the user has sent |
 | Allow language selection on login screen | Enables or disables the manual language selection on the login page |
 | Try to determine user language | When the manual language selection is active, try to determine the language of the user sent by his browser |
 
-
 ## Menu "Branding"
+In this menu you can change some texts shown on the user interface.
+
+| Name of setting | Description |
+|---        |---          |
+| Page Title | Overwrite the page title shown in the browser with your custom text |
+| Loading Description | Overwrite the text shown in the loading page (shown when the user gets logged in) |
+| Favicon   | An URL to a favicon to show in the browser instead of the default SnappyMail logo |
+
+💡 To add your personal or company logo to the SnappyMail UI please see [this topic](https://github.com/the-djmaze/snappymail/wiki/Custom-Themes#add-a-custom-image-to-the-login-page)
+
 ## Menu "Contacts"
 ## Menu "Security"
 ## Menu "Extensions"
