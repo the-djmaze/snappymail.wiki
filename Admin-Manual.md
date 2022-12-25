@@ -155,6 +155,14 @@ After setting up everything you can check the correctness of your DB settings wi
 💡 Inside the database SnappyMail connects the contact entries of a single user with his username. Keep this in mind when you're experimenting with different login extensions / plugins: if your users first log in with `user@example.com` and create some contacts these addresses are connected to `user@example.com`. If you later change the username of the users to something like `user` (e.g. when using ldap authentication or Nextcloud autologin) the same user that now will login with `user` will not see his contacts saved before with username `user@example.com`. You will have to update the database tables in this case to substitute `user@example.com` with `user`.
 
 ## Menu "Security"
-## Menu "Extensions"
+## Menu "Extensions" (Plugins)
+Plugins extend the functionality of SnappyMail. Administrators can activate extensions by checking the checkbox "Enable extensions" inside this menu. For more details how extensions work please see the [developer documentation](https://github.com/the-djmaze/snappymail/wiki/Developer-Documentation#the-snappymail-extensions-system-plugins).
+
+After activating the extensions functionality you will see a list of available extensions inside the public SnappyMail plugin repository and can install the different extensions by clicking on the download symbol (📥).
+
+Once an extension is installed the new functionalities are available to the users. If the plugin lets you configure some settings you can open a configuration dialog by clicking on the cogwheel symbol (⚙) beside the name of the installed plugin. An extension that connects for example to an LDAP will ask you for the server name and credentials to be used.
+
+SnappyMail automatically checks if newer versions of extensions are available inside the public repository. If true, it will offer you the possibility to update the installed plugin to the latest version.
+
 ## Menu "Config"
 ## Menu "About"
