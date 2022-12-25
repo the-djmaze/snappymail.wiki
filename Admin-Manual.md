@@ -126,6 +126,16 @@ In this menu you can change some texts shown on the user interface.
 💡 To add your personal or company logo to the SnappyMail UI please see [this topic](https://github.com/the-djmaze/snappymail/wiki/Custom-Themes#add-a-custom-image-to-the-login-page)
 
 ## Menu "Contacts"
+With SnappyMail your users can manage their contacts in an address book accessible by the symbol beside the "New message" button.
+![grafik](https://user-images.githubusercontent.com/116441962/209465428-eec613ea-d628-4113-ba76-e12116364af5.png)
+
+The prerequisite to use the address book functionality of SnappyMail is that on your server is installed a database driver for one of the following databases:
+- mysql
+- pgsql
+- sqlite
+
+
+
 ## Menu "Security"
 ## Menu "Extensions"
 ## Menu "Config"
