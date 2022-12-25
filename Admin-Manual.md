@@ -129,12 +129,16 @@ In this menu you can change some texts shown on the user interface.
 With SnappyMail your users can manage their contacts in an address book accessible by the symbol beside the "New message" button.
 ![grafik](https://user-images.githubusercontent.com/116441962/209465428-eec613ea-d628-4113-ba76-e12116364af5.png)
 
-The prerequisite to use the address book functionality of SnappyMail is that on your server is installed a database driver for one of the following databases:
-- mysql
-- pgsql
-- sqlite
+💡 The prerequisite to use the address book functionality of SnappyMail is that on your server is installed a database driver for one of the following databases:
+- MySQL
+- PostgreSQL
+- SQLite
 
-
+| Name of setting | Description |
+|---              |---          |
+| Enable contacts | Enables or disables the address book functionality for the users |
+| Allow contacts sync (with external CardDAV server) | When active, the SnappyMail user can setup a connection to an external CardDAV server inside his personal settings. SnappyMail will then synchronize the SnappyMail address book of the user with the address book on the CardDAV server (therefore the contacts from the external server will be imported into the local address book of SnappyMail). |
+| 
 
 ## Menu "Security"
 ## Menu "Extensions"
