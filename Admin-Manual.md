@@ -178,3 +178,5 @@ SnappyMail automatically checks if newer versions of extensions are available in
 
 ## Menu "Config"
 ## Menu "About"
+This menu shows you some credits about SnappyMail. \
+You can also see the version you are using at the moment and if there exists a newer release of SnappyMail that could be installed.
