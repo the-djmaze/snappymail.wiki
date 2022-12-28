@@ -126,7 +126,7 @@ In this menu you can change some texts shown on the user interface.
 💡 To add your personal or company logo to the SnappyMail UI please see [this topic](https://github.com/the-djmaze/snappymail/wiki/Custom-Themes#add-a-custom-image-to-the-login-page)
 
 ## Menu "Contacts"
-With SnappyMail your users can manage their contacts in an address book accessible by the symbol beside the "New message" button.
+With SnappyMail your users can manage their contacts in an address book accessible by the symbol beside the "New message" button. \
 ![grafik](https://user-images.githubusercontent.com/116441962/209465428-eec613ea-d628-4113-ba76-e12116364af5.png)
 
 💡 The prerequisite to use the address book functionality of SnappyMail is that on your server is installed a database driver (PDO extension) for one of the following databases:
@@ -158,7 +158,7 @@ After setting up everything you can check the correctness of your DB settings wi
 
 | Name of setting | Description |
 |---              |---          |
-| Use local proxy for external images | **TODO** |
+| Use local proxy for external images | If enabled, the images inside an email will be downloaded by the server SnappyMail is hosted on and therefore the server acts as a proxy. This way when downloading images only the IP address of the SnappyMail server will be visible to the remote server where the image is hosted. The IP of the SnappyMail user is not communicated because the user downloads the images from the local proxy. If not activated SnappyMail will behave like configured inside the `application.ini`/ [Menu Config](#menu-config) at `content_security_policy`. The server will, in this case, refuse to download external images because this Content Security Policy rules will eventually be violated |
 | Allow OpenPGP   | **TODO** |
 | Require verification of SSL certificate | **TODO** |
 | Allow self signed certificates | **TODO** |
