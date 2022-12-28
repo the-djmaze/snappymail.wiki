@@ -180,7 +180,16 @@ SnappyMail automatically checks if newer versions of extensions are available in
 A main part of the configuration of SnappyMail is saved inside a file `application.ini`. When you edit settings inside the appropriate menus of the Admin Panel, these settings may be saved directly to this file. \
 As there are some settings that only can be set directly in `application.ini` the menu "Config" gives you the possibility to access the complete file with a experimental editor.
 
+The following settings are available to edit.
 
+### Section "Webmail"
+
+| Name of setting | Default value    | Equivalent setting in Admin Panel | Description                                | 
+|---              |---               | ---                               | ---                                        |
+| title           | "SnappyMail Webmail" | see [Menu Branding](#menu-branding) | Text displayed as page title.        |
+| loading_description | "SnappyMail" | see [Menu Branding](#menu-branding) | Text displayed on startup                |
+| favicon_url     | `empty`          | see [Menu Branding](#menu-branding) | An URL to a favicon you would like to show instead the default SnappyMail favicon |
+| app_path        | `empty`          |                                     | **TODO** 
 
 ## Menu "About"
 This menu shows you some credits about SnappyMail. \
