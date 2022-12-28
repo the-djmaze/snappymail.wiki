@@ -184,12 +184,12 @@ The following settings are available to edit.
 
 ### Section "Webmail"
 
-| Name of setting | Default value    | Equivalent setting in Admin Panel | Description                                | 
-|---              |---               | ---                               | ---                                        |
-| title           | "SnappyMail Webmail" | see [Menu Branding](#menu-branding) | Text displayed as page title.        |
-| loading_description | "SnappyMail" | see [Menu Branding](#menu-branding) | Text displayed on startup                |
-| favicon_url     | `empty`          | see [Menu Branding](#menu-branding) | An URL to a favicon you would like to show instead the default SnappyMail favicon |
-| app_path        | `empty`          |                                     | **TODO** 
+| Name of setting | Default value         | Equivalent setting in Admin Panel   | Description                                | 
+|---              |---                    | ---                                 | ---                                        |
+| `title`         | `SnappyMail Webmail`  | see [Menu Branding](#menu-branding) | Text displayed as page title.              |
+| `loading_description` | `SnappyMail`    | see [Menu Branding](#menu-branding) | Text displayed on startup                  |
+| `favicon_url`   | `empty`               | see [Menu Branding](#menu-branding) | An URL to a favicon you would like to show instead the default SnappyMail favicon |
+| `app_path`      | `empty`               |                                     | **TODO**                                   |
 
 ## Menu "About"
 This menu shows you some credits about SnappyMail. \
