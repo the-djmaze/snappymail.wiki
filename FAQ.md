@@ -23,6 +23,8 @@ This is a security feature. You can enable it the following way:
 * Go to settings.
 * Enable 'Use local proxy for external images'.
 
+See also https://github.com/the-djmaze/snappymail/wiki/Admin-Manual#menu-security
+
 ## Enable Filters
 SnappyMail requires Sieve for managing filters.
 Sieve must be installed on the IMAP server and integrated in the IMAP daemon.
