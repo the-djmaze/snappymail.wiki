@@ -36,19 +36,32 @@ Supported Browsers: Google Chrome 69+, Firefox 78+, Safari 12+, Edge 79+
 
 ## General instructions
 
+### SSH
+```sh
+# Go to the directory where you want to install into
+cd /var/www/webmail/snappymail
+# Download and extract
+wget https://snappymail.eu/repository/latest.tar.gz
+tar -xzf latest.tar.gz
+# Set permissions
+find /var/www/webmail/snappymail -type d -exec chmod 755 {} \;
+find /var/www/webmail/snappymail -type f -exec chmod 644 {} \;
+chown -R www-data:www-data /var/www/webmail/snappymail
+```
+
+### FTP
 1. Grab the latest release [from the releases page](https://github.com/the-djmaze/SnappyMail/releases).
-2. Extract the release.
-3. Move the resulting directory to the document root of the (sub)domain that is serving webmail:
+2. Extract the release in an empty directory.
+3. Upload the directory content to the document root of the (sub)domain that is serving webmail
+4. You can the correct permissions and owner through shell, like:
 ```
-mv snappymail-2.x.x /var/www/webmail
+find /home/user/public_html/snappymail -type d -exec chmod 755 {} \;
+find /home/user/public_html/snappymail -type f -exec chmod 644 {} \;
+chown -R user:user /home/user/public_html/snappymail
 ```
-4. Set the correct permissions and change the owner:
-```
-find /var/www/webmail -type d -exec chmod 755 {} \;
-find /var/www/webmail -type f -exec chmod 644 {} \;
-chown -R www-data:www-data /var/www/webmail
-```
-5. Open the admin UI `https://example.com/?admin` to configure your mail server settings. Login with user "admin" and password from the file ```/var/www/webmail/data/_data_/_default_/admin_password.txt```. If you have problems to call the admin UI, please try it in private mode of your browser. This way cookies and other cached data of previous installations are ignored.
+
+### Now access the admin page
+Open the admin UI `https://example.com/?admin` to configure your mail server settings. Login with user "admin" and password from the file ```/var/www/webmail/data/_data_/_default_/admin_password.txt```. If you have problems to call the admin UI, please try it in private mode of your browser. This way cookies and other cached data of previous installations are ignored.
 
 ### Admin password
 :heavy_exclamation_mark: The password-file is created after first opening the admin UI!
