@@ -53,7 +53,7 @@ chown -R www-data:www-data /var/www/webmail/snappymail
 1. Grab the latest release [from the releases page](https://github.com/the-djmaze/SnappyMail/releases).
 2. Extract the release in an empty directory.
 3. Upload the directory content to the document root of the (sub)domain that is serving webmail
-4. You can the correct permissions and owner through shell, like:
+4. You can then set correct permissions and owner through shell, like:
 ```
 find /home/user/public_html/snappymail -type d -exec chmod 755 {} \;
 find /home/user/public_html/snappymail -type f -exec chmod 644 {} \;
