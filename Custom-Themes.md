@@ -17,7 +17,7 @@ And store the image as `[root]/themes/[themename]/images/background.jpg`
 
 Every other modification of the SnappyMail UI that can't be done in CSS has to be realized with a plugin. Plugins allow you for example to inject JS Code at the right time. Have a look at the [Developer Documentation](https://github.com/the-djmaze/snappymail/wiki/Developer-Documentation#javascript-inside-your-plugin) for more information about this topic.
 
-### Add a custom image to the login page
+## Add a custom image to the login page
 Rainloop had "premium features" like branding options. If you would like to use your company logo on the login page you can create your own custom theme and add something like this to your .css file:
 ```css
 #V-Login .descWrapper {
@@ -27,9 +27,19 @@ Rainloop had "premium features" like branding options. If you would like to use 
 }
 ```
 
-### Problems with caching
+## Problems with caching
 Because SnappyMail caches your images and stylesheet, you need to clear up caches to be able to see changes immediately after editing `styles.css` as well as any other resources of your custom theme.
 Example if you are using apache:
 ```bash
 rm -rf /home/webmail/public_html/data/_data_/_default_/cache && apachectl reload
 ```
+
+## Modify HTML templates
+This is not possible due to how templates are created and your theme will crash when there are modifications in the core.
+
+Instead, you could write a plugin/extension that modifies templates using the JavaScript `rl-view-model.create` event.
+For examples you can look at the:
+* Avatars extension modifies the MessageList and Message view templates to inject graphics.
+  https://github.com/the-djmaze/snappymail/blob/master/plugins/avatars/avatars.js#L189
+* Nextcloud extension modifies menus and composer window.
+  https://github.com/the-djmaze/snappymail/blob/master/plugins/nextcloud/js/composer.js
