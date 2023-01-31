@@ -1,13 +1,12 @@
-# Frequently Asked Questions
-The FAQ should help to find solutions to common problems.
+The Frequently Asked Questions area should help you to find solutions for common problems.
 
-## Admin login fails
+# Admin login fails
 This is mostly due to the wrong login name or passphrase.
 Open application.ini and modify the admin name and pass there.
 Keep the passphrase setting empty and SnappyMail will create one (just like at install).
 For further issues check the logs.
 
-## How do I enable logging?
+# How do I enable logging?
 Logs help the developer a lot to identify and fix problems. Logs are enabled in the `application.ini` file, that can be found in the directory `…/data/_data_/_default_/configs` of your SnappyMail installation. There are different types of logs:
 * Server side log (PHP)
   * Under [logs], set `enable = On`.
@@ -17,7 +16,7 @@ Logs help the developer a lot to identify and fix problems. Logs are enabled in 
   * Under [labs], set `use_app_debug_js = On`.
   * Click F12 to open the console in your browser and get the log from there.
 
-## When I click on 'Display external images', nothing happens.
+# When I click on 'Display external images', nothing happens.
 This is a security feature. You can enable it the following way:
 * Login to the admin UI.
 * Go to settings.
@@ -25,7 +24,7 @@ This is a security feature. You can enable it the following way:
 
 See also https://github.com/the-djmaze/snappymail/wiki/Admin-Manual#menu-security
 
-## Enable Filters
+# Enable Filters
 SnappyMail requires Sieve for managing filters.
 Sieve must be installed on the IMAP server and integrated in the IMAP daemon.
 Currently there is no other way to manage filters.
@@ -34,13 +33,13 @@ There you have to check "Allow sieve scripts" and enter the data of your server 
 
 After enabling filters in the Admin Panel the users can enter in their settings and should see a new menu "Filters" where for example an vacation message can be activated.
 
-## [105] Missing snappymail/v/x.x.x/include.php
+# [105] Missing snappymail/v/x.x.x/include.php
 When you upgrade, a lot of files are replaced.
 If `/snappymail/v/x.x.x/` exists, open `/index.php` and check the value of `APP_VERSION`.
 When they are the same, your PHP OPcache does not reload the files and has the old file in cache and uses that.
 Reload your PHP-FPM or FastCGI to get this solved.
 
-## Nextcloud "App with id snappymail has invalid signature"
+# Nextcloud "App with id snappymail has invalid signature"
 Sometimes i upload a new version of the release due to my own stupid "built release" mistakes.
 But apps.nextcloud.com doesn't allow me to do anything (remove, revoke, special version numbers, etc.).
 So the result is that i can only overwrite an existing release and wait a few hours.
