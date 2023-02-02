@@ -34,6 +34,9 @@ Example if you are using apache:
 rm -rf /home/webmail/public_html/data/_data_/_default_/cache && apachectl reload
 ```
 
+## Nextcloud
+Read https://github.com/the-djmaze/snappymail/issues/875
+
 ## Modify HTML templates
 This is not possible due to how templates are created and your theme will crash when there are modifications in the core.
 
