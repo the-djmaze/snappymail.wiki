@@ -44,3 +44,6 @@ Sometimes i upload a new version of the release due to my own stupid "built rele
 But apps.nextcloud.com doesn't allow me to do anything (remove, revoke, special version numbers, etc.).
 So the result is that i can only overwrite an existing release and wait a few hours.
 Then Nextcloud updates to the signature and invalid becomes valid.
+
+# Gmail
+This currently only works with App Passwords, read: https://support.google.com/mail/answer/185833
