@@ -49,3 +49,5 @@ IMAP[INFO]: Disconnected from "tcp://localhost:143" (success)
 IMAP[DEBUG]: 0.28226494789123454 (net session)
 ```
 
+## Dovecot
+You can speed up your server using ElasticSearch https://github.com/filiphanes/fts-elastic
