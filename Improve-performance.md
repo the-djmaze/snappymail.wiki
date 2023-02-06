@@ -50,4 +50,4 @@ IMAP[DEBUG]: 0.28226494789123454 (net session)
 ```
 
 ## Dovecot
-You can speed up your server using ElasticSearch https://github.com/filiphanes/fts-elastic
+You can speed this up using ElasticSearch https://github.com/filiphanes/fts-elastic
