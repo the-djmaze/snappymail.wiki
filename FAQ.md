@@ -9,11 +9,11 @@ For further issues check the logs.
 # How do I enable logging?
 Logs help the developer a lot to identify and fix problems. Logs are enabled in the `application.ini` file, that can be found in the directory `…/data/_data_/_default_/configs` of your SnappyMail installation. There are different types of logs:
 * Server side log (PHP)
-  * Under [logs], set `enable = On`.
+  * Under [logs] OR [debug], set `enable = On`.
   * Get your log from `…/data/_data_/_default_/logs`.
-  * Under [logs] you can also change `level = 4` to show/hide some messages from the logs.
+  * Under [logs] you can also change `level = 4` to show/hide some messages from the logs. (when [debug] enabled it logs everything)
 * Client side log (Javascript)
-  * Under [labs], set `use_app_debug_js = On`.
+  * Under [debug], set `javascript = On`.
   * Click F12 to open the console in your browser and get the log from there.
 
 # When I click on 'Display external images', nothing happens.
