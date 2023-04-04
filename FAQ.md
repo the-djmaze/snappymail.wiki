@@ -40,10 +40,11 @@ When they are the same, your PHP OPcache does not reload the files and has the o
 Reload your PHP-FPM or FastCGI to get this solved.
 
 # Nextcloud "App with id snappymail has invalid signature"
-Sometimes i upload a new version of the release due to my own stupid "built release" mistakes.
+Sometimes i upload a new version of the release due to "built release" mistakes.
 But apps.nextcloud.com doesn't allow me to do anything (remove, revoke, special version numbers, etc.).
 So the result is that i can only overwrite an existing release and wait a few hours.
 Then Nextcloud updates to the signature and invalid becomes valid.
+It would have been good if NextCloud allowed version numbers like '2.27.3.0' and '2.27.3.1' but it faulty sees them as "Unstable"
 
 # Gmail
 This currently only works with App Passwords, read: https://support.google.com/mail/answer/185833
