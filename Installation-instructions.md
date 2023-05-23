@@ -161,6 +161,11 @@ https://github.com/the-djmaze/snappymail/issues/697
 
 https://www.freshports.org/mail/snappymail/
 
+## HestiaCP
+
+Integrated at https://github.com/hestiacp/hestiacp/pull/3590
+Should become available in v1.8
+
 ## Nextcloud
 
 Information how to install the Nextcloud App for Snappymail can be found here https://github.com/the-djmaze/snappymail/blob/master/integrations/nextcloud/snappymail/README.md .
