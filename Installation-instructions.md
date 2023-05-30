@@ -65,6 +65,8 @@ Open the admin UI `https://example.com/?admin` to configure your mail server set
 :heavy_exclamation_mark: The password-file is created after first opening the admin UI!
 
 :heavy_exclamation_mark: Be sure to immediately change the default password!
+
+:heavy_exclamation_mark: after changing the default password the `admin_password.txt` is deleted.
 ```
 www.yourdomain.com/webmail?admin
 ```
