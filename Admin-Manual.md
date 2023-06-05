@@ -92,6 +92,12 @@ Your server has to support the "ManageSieve" protocol and must offer a service t
 | Port      | The port to use to connect to your SIEVE server e.g. `4190`|
 | Timeout   | Time to wait for a response from your SIEVE server |
 
+#### White List settings
+
+When you have configured a domain inside the SnappyMail Domains everyone that can reach your server could use SnappyMail using his credentials for that configured domain. Especially when you configure SnappyMail to connect to a domain of a free email service provider (Microsoft, Google etc.) it's likely you would like to restrict the use of SnappyMail to just some users. The list of users enabled to access their mails through SnappyMail is configured inside the `White List` tab of the domain settings.
+
+Simply insert a space delimited list of local parts of the email addresses you would like to enable to access. If for example you would like to allow the person behind user.name@example.com to access just insert `user.name` in the text field.
+
 ### Add Alias
 After creating a domain you can add aliases for this domain configuration. This enables the users of SnappyMail to login with multiple mail addresses (the "main domain" and the alias). If you own two domains that share the same IMAP and SMTP configuration you don't need to reinsert the whole information twice.
 The button `add alias` opens the following dialog:
