@@ -1,8 +1,8 @@
-This article helps with the setup of SnappyMail, it assumes a server that runs without a control panel (like cPanel, Plesk, DirectAdmin, etc). Instructions for servers with a control panel will follow.
+This article helps with the setup of SnappyMail, it assumes a server that runs without a control panel (like cPanel, Plesk, DirectAdmin, etc.).  Instructions for servers with a control panel will follow.
 
 # Security considerations
 
-Best practice would be to install webmail on a separate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this RainLoop fork, PHP doesn't have a perfect track record. Thus, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, it increases the scalability and stability.
+Best practice would be to install webmail on a separate server, rather than on the mailserver. This creates service isolation and segmentation and tremendously benefits security. Despite the more hardened approach of this RainLoop fork, PHP doesn't have a perfect track record; hence, decreasing the attack surface through isolation/segmentation is considered best practice. Furthermore, this helps by increasing scalability and stability.
 
 # Requirements
 
@@ -30,13 +30,13 @@ Optional extensions:
 * xxtea (PECL, to be faster than xxtea.php)
 * zip (to download mail attachments as zip)
 
-Supported Browsers: Google Chrome 69+, Firefox 78+, Safari 12+, Edge 79+
+Supported Browsers: Google Chrome 69+, Firefox 78+, Opera 100+, Safari 12+, Edge 79+
 
 ## XXTEA, OpenSSL & Sodium
 
 When OpenSSL and/or Sodium is detected, SnappyMail will only use XXTEA for migrating from RainLoop.
-After that it will use Sodium (best) else OpenSSL to encrypt secure data.
-It is advised to always have OpenSSL, and Sodium if available.
+After that it will use Sodium (best) or else OpenSSL to encrypt secure data.
+It is advised to always have OpenSSL, and then Sodium if available.
 
 
 # General instructions
@@ -79,7 +79,7 @@ www.yourdomain.com/webmail?admin
 ```
 
 ## Secure `data` folder
-You can move the `data` folder outside public http access for security.
+You can move the `data` folder outside public HTTP access for security.
 1. Rename /var/www/webmail/_include.php to /var/www/webmail/include.php
 2. Edit include.php and in there set the new APP_DATA_FOLDER_PATH. Like:
 ```php
@@ -106,9 +106,11 @@ All the additional reconfiguration will be done by the product on next run.
 When the everything works, you may remove any old version that resides in /snappymail/v/.
 
 # Migration/Upgrade from RainLoop
-SnappyMail is a semi-drop-in replacement for RainLoop. Due to changes in the plugin/extension management code, most plugins from RainLoop are not compatible, so you will need to replace them with equivalents from this SnappyMail repository, or if they're custom plugins, modify the code for compatibility with SnappyMail. See the plugins directory in this repository for samples to determine how best to modify your custom plugins to work with SnappyMail.
+SnappyMail is a semi-drop-in replacement for RainLoop.  Due to changes in the plugin/extension management code, most plugins from RainLoop are not compatible, so you will need to replace them with equivalents from this SnappyMail repository, or if they're custom plugins, modify the code for compatibility with SnappyMail.  See the plugins directory in this repository for samples to determine how best to modify your custom plugins to work with SnappyMail.
 
 If you have very few plugins activated, you can expect minimal downtime from this migration. If there are many, it may take several hours to replace them all with compatible code.
+
+For domain name files, the .INI file format has been upgraded to JSON, but comparing examples should make this fairly straight-forward since the keywords used in the .INI files are named the same as the keys in the corresponding .JSON files.
 
 1. Backup your RainLoop directory and database (this is essential in case of issues with the migration)
 2. In the RainLoop admin, make note of each plugin you have which is activated and check to be sure a [SnappyMail equivalent exists here](https://github.com/the-djmaze/snappymail/tree/master/plugins). If you have plugins for which there is no equivalent, you'll need to write that code or hire a dev to do so before proceeding.
@@ -192,7 +194,7 @@ https://github.com/YunoHost-Apps/snappymail_ynh
 ## Nginx
 ```
 ###
-# Redirect insecure HTTP to the more secure HTTPS
+# Redirect non-secure (unencrypted) HTTP to the more secure (encrypted) HTTPS
 server {
 	listen 80 default_server;
 	listen [::]:80 default_server;
