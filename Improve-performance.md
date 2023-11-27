@@ -87,6 +87,8 @@ Sorting relies on the smart capabilities of the IMAP software.
 When it is slow, this speeds things up, but does disable the sorting features.
 Messages will probably be shown based on receival so when an old message is received it will be shown as first and the list could be a big mess.
 
+Read more at https://github.com/the-djmaze/snappymail/issues/1022
+
 ## Disable messages THREAD(ed) view
 1. Go to Admin -> Domains -> "the domain"
 2. In the `Disable capabilities` section check `THREAD`
