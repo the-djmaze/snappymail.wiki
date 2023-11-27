@@ -59,7 +59,7 @@ IMAP[DEBUG]: 0.28226494789123454 (net session)
 RFC 5819 LIST-STATUS is a way to return a lot of info instantly from the IMAP server.
 This way SnappyMail only has to do 1 request to the IMAP server to fetch all required information of all folders.
 When the IMAP server is slow (for whatever reason) this kind of request can take a very long time.
-With the above setting you disable the feature and SnappyMail has to do several requests on the background (depends on on the amount of folders).
+With the above setting you disable the feature and SnappyMail has to do several requests on the background (depends on the amount of folders).
 
 ## Disable folders METADATA
 1. Go to Admin -> Domains -> "the domain"
@@ -74,7 +74,7 @@ With the above setting you disable the feature and SnappyMail has no support to 
 2. In the `Disable capabilities` section check `STATUS SIZE`
 3. Hit the save button at the bottom
 
-With STATUS SIZE each folder size is calculated by the IMAP software.
+With STATUS SIZE each folder size is calculated by the IMAP software and shown in the Settings -> Folders section
 
 Also read https://github.com/the-djmaze/snappymail/issues/1303
 
@@ -85,6 +85,7 @@ Also read https://github.com/the-djmaze/snappymail/issues/1303
 
 Sorting relies on the smart capabilities of the IMAP software.
 When it is slow, this speeds things up, but does disable the sorting features.
+Messages will probably be shown based on receival so when an old message is received it will be shown as first and the list could be a big mess.
 
 ## Disable messages THREAD(ed) view
 1. Go to Admin -> Domains -> "the domain"
