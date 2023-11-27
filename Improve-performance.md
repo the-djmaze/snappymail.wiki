@@ -99,5 +99,5 @@ When it is slow, this speeds things up, but does disable the threaded view featu
 - https://github.com/the-djmaze/snappymail/issues/724
 - https://github.com/the-djmaze/snappymail/issues/1071
 
-## Dovecot
+# Dovecot
 You can speed this up using ElasticSearch https://github.com/filiphanes/fts-elastic
