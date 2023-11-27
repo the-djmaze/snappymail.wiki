@@ -95,6 +95,14 @@ When fetching the messages list SnappyMail can combine messages in a thread.
 This relies on the smart capabilities of the IMAP software.
 When it is slow, this speeds things up, but does disable the threaded view features.
 
+## Shorten messages list
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Limits` section set `Messages` to an amount you prefer (say 1000)
+3. Hit the save button at the bottom
+
+When there are more then N messages (say 1000) the system will not fetch all messages uid's for sorting.
+It will only fetch a subset to speed things up.
+
 ## Also read issues
 - https://github.com/the-djmaze/snappymail/issues/724
 - https://github.com/the-djmaze/snappymail/issues/1071
