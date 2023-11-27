@@ -49,5 +49,50 @@ IMAP[INFO]: Disconnected from "tcp://localhost:143" (success)
 IMAP[DEBUG]: 0.28226494789123454 (net session)
 ```
 
+# Things that could speed up your instance
+
+## Disable folders LIST-STATUS
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Disable capabilities` section check `LIST-STATUS`
+3. Hit the save button at the bottom
+
+RFC 5819 LIST-STATUS is a way to return a lot of info instantly from the IMAP server.
+This way SnappyMail only has to do 1 request to the IMAP server to fetch all required information of all folders.
+When the IMAP server is slow (for whatever reason) this kind of request can take a very long time.
+With the above setting you disable the feature and SnappyMail has to do several requests on the background (depends on on the amount of folders).
+
+## Disable folders METADATA
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Disable capabilities` section check `METADATA`
+3. Hit the save button at the bottom
+
+The folders METADATA is fetched to support RFC 5464, RFC 6154 and Kolab.
+With the above setting you disable the feature and SnappyMail has no support to check for comments nor special-use nor integrate with Kolab.
+
+## Disable folders STATUS SIZE
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Disable capabilities` section check `STATUS SIZE`
+3. Hit the save button at the bottom
+
+With STATUS SIZE each folder size is calculated by the IMAP software.
+Also see https://github.com/the-djmaze/snappymail/issues/1303
+
+## Disable messages SORT(ing)
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Disable capabilities` section check `SORT`
+3. Hit the save button at the bottom
+
+Sorting relies on the smart capabilities of the IMAP software.
+When it is slow, this speeds things up, but does disable the sorting features.
+
+## Disable messages THREAD(ed) view
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Disable capabilities` section check `THREAD`
+3. Hit the save button at the bottom
+
+When fetching the messages list SnappyMail can combine messages in a thread.
+This relies on the smart capabilities of the IMAP software.
+When it is slow, this speeds things up, but does disable the threaded view features.
+
 ## Dovecot
 You can speed this up using ElasticSearch https://github.com/filiphanes/fts-elastic
