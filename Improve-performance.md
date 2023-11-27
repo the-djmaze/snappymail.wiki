@@ -75,7 +75,6 @@ With the above setting you disable the feature and SnappyMail has no support to 
 3. Hit the save button at the bottom
 
 With STATUS SIZE each folder size is calculated by the IMAP software.
-Also see https://github.com/the-djmaze/snappymail/issues/1303
 
 ## Disable messages SORT(ing)
 1. Go to Admin -> Domains -> "the domain"
@@ -93,6 +92,11 @@ When it is slow, this speeds things up, but does disable the sorting features.
 When fetching the messages list SnappyMail can combine messages in a thread.
 This relies on the smart capabilities of the IMAP software.
 When it is slow, this speeds things up, but does disable the threaded view features.
+
+## Also read issues
+- #724
+- #1071
+- #1303
 
 ## Dovecot
 You can speed this up using ElasticSearch https://github.com/filiphanes/fts-elastic
