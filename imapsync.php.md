@@ -5,7 +5,7 @@ But there are differences to cope with special IMAP extensions (like handling th
 
 Example:
 ```
-imapsync.php \
+/path/to/snappymail/v/0.0.0/imapsync.php \
   --host1 test1.snappymail.eu \
   --user1 test1               \
   --password1 "secret1"       \
