@@ -51,6 +51,10 @@ IMAP[DEBUG]: 0.28226494789123454 (net session)
 
 # Things that could speed up your instance
 
+## IMAP Proxy
+Dovecot allows you to keep remote connections alive by proxying
+https://doc.dovecot.org/admin_manual/dovecot_proxy/
+
 ## Disable folders LIST-STATUS
 1. Go to Admin -> Domains -> "the domain"
 2. In the `Disable capabilities` section check `LIST-STATUS`
