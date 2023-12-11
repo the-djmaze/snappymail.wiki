@@ -49,7 +49,7 @@ IMAP[INFO]: Disconnected from "tcp://localhost:143" (success)
 IMAP[DEBUG]: 0.28226494789123454 (net session)
 ```
 
-# Things that could speed up your instance
+# Things that could speed up your instance and prevent timeouts
 
 ## IMAP Proxy
 Dovecot allows you to keep remote connections alive by proxying
