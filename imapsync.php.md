@@ -57,7 +57,7 @@ Example:
   OPTIONS/folders
 
      --rootfolder   : prepend this name to each target folder.
-                      Like "INBOX" becomes "test.INBOX"
+                      For example `--rootfolder "test"` then "INBOX" becomes "test.INBOX"
 
   OPTIONS/behavior
 
