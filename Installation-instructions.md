@@ -36,7 +36,7 @@ Supported Browsers: Google Chrome 69+, Firefox 78+, Opera 100+, Safari 12+, Edge
 
 When OpenSSL and/or Sodium is detected, SnappyMail will only use XXTEA for migrating from RainLoop.
 After that it will use Sodium (best) or else OpenSSL to encrypt secure data.
-It is advised to always have OpenSSL, and then Sodium if available.
+It is advised to always have OpenSSL and Sodium installed.
 
 
 # General instructions
