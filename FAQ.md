@@ -52,7 +52,7 @@ This currently only works with App Passwords, read: https://support.google.com/m
 # OAuth2 / OAUTHBEARER
 This login mechanism is used by Gmail, Outlook and some others.
 It is not fully supported by SnappyMail due to a few reasons:
-1. You must register your SnappyMail instance (and domain name) at the OAuth provider
+1. You must register your SnappyMail instance (and domain name) at the OAuth provider (try it, and find the horror process)
 2. Access and Refresh tokens expire randomly so there's no clue when operations fail and user must login again
 3. User experience is off as you leave the website to a different one and come back later (hopefully)
 4. There's no guarantee that the login response contains a valid email address to use
