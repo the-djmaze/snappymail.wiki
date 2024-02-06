@@ -2,7 +2,7 @@
 ```
 require ["fileinto","imap4flags"];
 
-if header :contains ["To", "CC"] "demo@snappymail.eu"
+if header :contains ["To", "CC"] "demo+sieve@snappymail.eu"
 {
     addflag "\\Seen";
     fileinto "SnappyMail.demo";
