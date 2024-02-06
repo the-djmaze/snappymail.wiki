@@ -1,3 +1,15 @@
+# File certain messages and mark as read
+```
+require ["fileinto","imap4flags"];
+
+if header :contains ["To", "CC"] "demo@snappymail.eu"
+{
+    addflag "\\Seen";
+    fileinto "SnappyMail.demo";
+    stop;
+}
+```
+
 # Vacation Responder
 ```
 require ["date", "relational", "vacation"];
@@ -7,7 +19,7 @@ if allof(currentdate :value "ge" "date" "2023-08-01", currentdate :value "le" "d
 }
 ```
 
-# Put incoming messages in folders by date
+# Put messages in folders by date
 ```
 require ["date", "variables", "fileinto"];
 
