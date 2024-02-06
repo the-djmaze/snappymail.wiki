@@ -48,3 +48,16 @@ It would have been good if NextCloud allowed version numbers like '2.27.3.0' and
 
 # Gmail
 This currently only works with App Passwords, read: https://support.google.com/mail/answer/185833
+
+# OAuth2 / OAUTHBEARER
+This login mechanism is used by Gmail, Outlook and some others.
+It is not fully supported by SnappyMail due to a few reasons:
+1. You must register your SnappyMail instance (and domain name) at the OAuth provider
+2. Access and Refresh tokens expire randomly so there's no clue when operations fail and user must login again
+3. User experience is off as you leave the website to a different one and come back later (hopefully)
+4. There's no guarantee that the login response contains a valid email address to use
+5. OpenID Connect (OIDC) is better, but not perfect yet.
+
+# 2FA
+Everyone loves it, so we support TOTP.
+Hardware keys are not supported yet, but with WebAuthn this could be possible.
