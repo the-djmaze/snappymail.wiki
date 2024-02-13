@@ -190,6 +190,10 @@ https://github.com/NixOS/nixpkgs/tree/master/pkgs/servers/snappymail
 
 https://github.com/YunoHost-Apps/snappymail_ynh
 
+## QNAP
+
+https://www.myqnap.org/?s=SnappyMail&post_type=product
+
 # Webserver configuration
 ## Nginx
 ```
