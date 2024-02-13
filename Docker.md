@@ -11,7 +11,9 @@ This version uses https://github.com/docker-mailserver/docker-mailserver
 Other docker examples are here:
 https://github.com/the-djmaze/snappymail/tree/master/examples/docker
 
-Also read #44 and #965
+Also read:
+- https://github.com/the-djmaze/snappymail/issues/44
+- https://github.com/the-djmaze/snappymail/issues/965
 
 ## Persistent data
 The volume is located at `/var/lib/snappymail`.
