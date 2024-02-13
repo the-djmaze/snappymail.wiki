@@ -1,0 +1,14 @@
+https://hub.docker.com/r/djmaze/snappymail/tags
+`docker pull djmaze/snappymail:latest`
+
+https://github.com/the-djmaze/snappymail/pkgs/container/snappymail
+`docker pull ghcr.io/the-djmaze/snappymail:latest`
+
+Also read #44 and #965
+
+## Persistent data
+The volume is located at `/var/lib/snappymail`.
+Read more info at https://docs.docker.com/get-started/05_persisting_data/
+
+## readonly configuration mount
+Currently not possible.
