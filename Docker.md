@@ -1,3 +1,5 @@
+## Installation
+
 https://hub.docker.com/r/djmaze/snappymail/tags
 `docker pull djmaze/snappymail:latest`
 
