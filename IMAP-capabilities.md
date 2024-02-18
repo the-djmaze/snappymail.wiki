@@ -50,6 +50,7 @@ Like:
 * APPENDLIMIT
 * SIZE
 * MAILBOXID
+
 Disabling this feature allows faster loading of the folders list.
 SnappyMail will then ask the status of each folder later in a queue.
 
