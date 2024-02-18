@@ -25,6 +25,7 @@ If the server fails in decoding, it is best to disable this capability.
 
 ## CONDSTORE
 This is a very important capability that allows SnappyMail for better cache handling by fetching the HIGHESTMODSEQ of the folder/mailbox.
+Also read [QRESYNC](#qresync)
 
 ## ENABLE
 This enables features on the server. Currently SnappyMail uses 2:
