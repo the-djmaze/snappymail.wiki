@@ -40,8 +40,8 @@ This enables features on the server. Currently 2 are used:
 ## LIST-EXTENDED
 Allows to instantly fetch more folder/mailbox info with the LIST command.
 Like:
-* CHILDREN
-* SPECIAL-USE
+* [CHILDREN](#children)
+* [SPECIAL-USE](#special-use)
 * SUBSCRIBED
 
 Disabling this feature allows faster loading of the folders list.
