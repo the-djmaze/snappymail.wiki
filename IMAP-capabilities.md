@@ -104,8 +104,6 @@ Used by `\MailSo\ImapClient::ServerID()`
 
 ## IDLE
 
-## IMAP4REV1
-
 ## LOGIN-REFERRALS
 
 ## MULTIAPPEND
