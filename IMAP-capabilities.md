@@ -21,22 +21,22 @@ Which type of login methods are allowed to use.
 Can be things like: LOGIN, PLAIN, SCRAM, etc.
 
 ## BINARY
-This lets the server perform content-type decoding prior to transmitting message data to SnappyMail.
+This lets the server perform content-type decoding prior to transmitting message data.
 When disabled, SnappyMail has to decode the data itself through PHP (in the future maybe through JavaScript).
 If the server fails in decoding, it is best to disable this capability.
 
 ## CONDSTORE
-This is a very important capability that allows SnappyMail for better cache handling by fetching the HIGHESTMODSEQ of the folder/mailbox.
+This is a very important capability that allows for better cache handling by fetching the HIGHESTMODSEQ of the folder/mailbox.
 Also read [QRESYNC](#qresync)
 
 ## ENABLE
-This enables features on the server. Currently SnappyMail uses 2:
+This enables features on the server. Currently 2 are used:
 1. `IMAP4rev1` to tell IMAP4rev2 server to use v1
 2. `UTF8=ACCEPT` to tell the server we want to communicate in UTF-8 mode
 
 
 ## LIST-EXTENDED
-Allows SnappyMail to instantly fetch more folder/mailbox info with the LIST command.
+Allows to instantly fetch more folder/mailbox info with the LIST command.
 Like:
 * CHILDREN
 * SPECIAL-USE
@@ -74,10 +74,13 @@ When enabled, this makes the login process faster.
 ## SORT
 
 ## SPECIAL-USE
+Allows to know which folders/mailboxes are default for sent, archive, trash, etc.
 
 ## STATUS=SIZE
+Allows to show how much bytes the folders/mailboxes contains.
 
 ## THREAD
+Allows to show message threads
 
 ## UIDPLUS
 
@@ -92,15 +95,15 @@ When enabled, this makes the login process faster.
 
 ## CHILDREN
 Returns the `\haschildren` or `\hasnochildren` flag on folders/mailboxes.
-This is handy to know if a certain folder/mailbox has children, but currently not used by because SnappyMail loads the complete mailbox hierarchy.
+This is handy to know if a certain folder/mailbox has children, but currently not used by because the complete mailbox hierarchy is loaded.
 
 ## CONTEXT=SEARCH
 
 ## ESEARCH
-Used by `\MailSo\ImapClient::MessageSimpleESearch()` to fill SnappyMail messages list
+Used by `\MailSo\ImapClient::MessageSimpleESearch()` to fill the messages list
 
 ## ESORT
-Used by `\MailSo\ImapClient::MessageSimpleESort()` to fill SnappyMail messages list
+Used by `\MailSo\ImapClient::MessageSimpleESort()` to fill the messages list
 
 ## I18NLEVEL=1
 
