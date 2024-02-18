@@ -1,5 +1,5 @@
 When you click on a domain at `?admin#/domains`, you can disable capabilities on the IMAP tab.
-You can also do this at `data/_data_/_default_/domains/*.json`
+You can also do this at `data/_data_/_default_/domains/*.json`.
 This allows you to prevent errors in the IMAP server or [improve speed](https://github.com/the-djmaze/snappymail/wiki/Improve-performance#disable-capabilities).
 
 
