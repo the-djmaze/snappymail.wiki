@@ -64,6 +64,8 @@ Like:
 ## LITERAL+
 
 ## METADATA
+This is used to get more information about the folders.
+Like: comments, special-use and kolab folder type.
 
 ## MOVE
 
