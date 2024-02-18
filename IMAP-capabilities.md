@@ -17,6 +17,7 @@ In the future this also allows the user to add/edit/delete the access for others
 ![image](https://github.com/the-djmaze/snappymail/assets/3752035/f08fb4db-0c9e-41fb-8233-98d8939bf370)
 
 ## APPENDLIMIT
+Th provides the ability to advertise a maximum upload size allowed by the IMAP server, so that we know the size limitation.
 
 ## AUTH=*
 Which type of login methods are allowed to use.
