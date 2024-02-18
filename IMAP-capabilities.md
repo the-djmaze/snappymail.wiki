@@ -63,6 +63,7 @@ SnappyMail will then ask the status of each folder later in a queue.
 ## PREVIEW
 
 ## QRESYNC
+When CONDSTORE is not available (disabled), this is used for better cache handling of the folder/mailbox.
 
 ## SASL-IR
 
