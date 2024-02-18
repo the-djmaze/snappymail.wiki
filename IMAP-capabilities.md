@@ -3,7 +3,7 @@ You can also do this at `data/_data_/_default_/domains/*.json`.
 This allows you to prevent errors in the IMAP server or [improve speed](https://github.com/the-djmaze/snappymail/wiki/Improve-performance#disable-capabilities).
 
 
-![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/9b73c7cb-4f90-4e93-9e17-1b4b7325db0a)
+![image](https://github.com/the-djmaze/snappymail/assets/3752035/9b73c7cb-4f90-4e93-9e17-1b4b7325db0a)
 
 By default a few capabilities are shown. If you want all capabilities that the server supports, you must hit the `[Test]` button WITH login credentials.
 
@@ -14,7 +14,7 @@ Below you will find info about each capability.
 ## ACL / RIGHTS=
 Allows a user to see which access permissions a certain folder/mailbox has.
 In the future this also allows the user to add/edit/delete the access for others.
-![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/f08fb4db-0c9e-41fb-8233-98d8939bf370)
+![image](https://github.com/the-djmaze/snappymail/assets/3752035/f08fb4db-0c9e-41fb-8233-98d8939bf370)
 
 ## AUTH=*
 Which type of login methods are allowed to use.
