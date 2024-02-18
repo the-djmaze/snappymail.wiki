@@ -40,21 +40,23 @@ Allows to instantly fetch more folder/mailbox info with the LIST command.
 Like:
 * CHILDREN
 * SPECIAL-USE
-* STATUS
 * SUBSCRIBED
-* MESSAGES
-* UNSEEN
-* UIDNEXT
-* UIDVALIDITY
-* HIGHESTMODSEQ
-* APPENDLIMIT
-* SIZE
-* MAILBOXID
 
 Disabling this feature allows faster loading of the folders list.
 SnappyMail will then ask the status of each folder later in a queue.
 
 ## LIST-STATUS
+Allows to instantly fetch more folder/mailbox info with the LIST command.
+Like:
+* STATUS
+* MESSAGES
+* UNSEEN
+* UIDNEXT
+* UIDVALIDITY
+* HIGHESTMODSEQ
+* [APPENDLIMIT](#appendlimit)
+* [SIZE](#status-size)
+* [MAILBOXID](#objectid)
 
 ## LITERAL+
 
