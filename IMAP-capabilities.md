@@ -16,6 +16,8 @@ Allows a user to see which access permissions a certain folder/mailbox has.
 In the future this also allows the user to add/edit/delete the access for others.
 ![image](https://github.com/the-djmaze/snappymail/assets/3752035/f08fb4db-0c9e-41fb-8233-98d8939bf370)
 
+## APPENDLIMIT
+
 ## AUTH=*
 Which type of login methods are allowed to use.
 Can be things like: LOGIN, PLAIN, SCRAM, etc.
@@ -55,7 +57,7 @@ Like:
 * UIDVALIDITY
 * HIGHESTMODSEQ
 * [APPENDLIMIT](#appendlimit)
-* [SIZE](#status-size)
+* [SIZE](#statussize)
 * [MAILBOXID](#objectid)
 
 ## LITERAL+
@@ -65,6 +67,8 @@ Like:
 ## MOVE
 
 ## NAMESPACE
+
+## OBJECTID
 
 ## PREVIEW
 
