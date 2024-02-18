@@ -55,10 +55,10 @@ Like:
 * UNSEEN
 * UIDNEXT
 * UIDVALIDITY
-* HIGHESTMODSEQ (requires [CONDSTORE](#condstore) or [QRESYNC](#qresync))
+* HIGHESTMODSEQ _(requires capability [CONDSTORE](#condstore) or [QRESYNC](#qresync))_
 * [APPENDLIMIT](#appendlimit)
-* SIZE (requires [STATUS=SIZE](#statussize))
-* MAILBOXID (requires [OBJECTID](#objectid))
+* SIZE _(requires capability [STATUS=SIZE](#statussize))_
+* MAILBOXID _(requires capability [OBJECTID](#objectid))_
 
 ## LITERAL+
 
