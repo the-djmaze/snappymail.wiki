@@ -81,7 +81,7 @@ SnappyMail will then ask the status of each folder later in a queue.
 ## WITHIN
 
 
-# Currently not by SnappyMail
+# Currently not used
 
 ## CATENATE
 
