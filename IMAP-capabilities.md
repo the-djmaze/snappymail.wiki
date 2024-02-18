@@ -14,7 +14,7 @@ Below you will find info about each capability.
 ## ACL / RIGHTS=
 Allows a user to see which access permissions a certain folder/mailbox has.
 In the future this also allows the user to add/edit/delete the access for others.
-![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/01468076-2d6a-4334-a7f0-826f8fa5c659)
+![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/f08fb4db-0c9e-41fb-8233-98d8939bf370)
 
 ## AUTH=*
 Which type of login methods are allowed to use.
