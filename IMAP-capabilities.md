@@ -1,0 +1,119 @@
+When you click on a domain at `?admin#/domains`, you can disable capabilities on the IMAP tab.
+You can also do this at `data/_data_/_default_/domains/*.json`
+
+![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/9b73c7cb-4f90-4e93-9e17-1b4b7325db0a)
+
+By default a few capabilities are shown. If you want all capabilities that the server supports, you must hit the `[Test]` button WITH login credentials.
+
+Below you will find info about each capability.
+
+# Used by SnappyMail
+
+## ACL / RIGHTS=
+Allows a user to see which access permissions a certain folder/mailbox has.
+In the future this also allows the user to add/edit/delete the access for others.
+![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/01468076-2d6a-4334-a7f0-826f8fa5c659)
+
+## AUTH=*
+Which type of login methods are allowed to use.
+Can be things like: LOGIN, PLAIN, SCRAM, etc.
+
+## BINARY
+This lets the server perform content-type decoding prior to transmitting message data to SnappyMail.
+When disabled, SnappyMail has to decode the data itself through PHP (in the future maybe through JavaScript).
+If the server fails in decoding, it is best to disable this capability.
+
+## CONDSTORE
+This is a very important capability that allows SnappyMail for better cache handling by fetching the HIGHESTMODSEQ of the folder/mailbox.
+
+## ENABLE
+This enables features on the server. Currently SnappyMail uses 2:
+1. `IMAP4rev1` to tell IMAP4rev2 server to use v1
+2. `UTF8=ACCEPT` to tell the server we want to communicate in UTF-8 mode
+
+
+## LIST-EXTENDED
+Allows SnappyMail to instantly fetch more folder/mailbox info with the LIST command.
+Like:
+* CHILDREN
+* SPECIAL-USE
+* STATUS
+* SUBSCRIBED
+* MESSAGES
+* UNSEEN
+* UIDNEXT
+* UIDVALIDITY
+* HIGHESTMODSEQ
+* APPENDLIMIT
+* SIZE
+* MAILBOXID
+Disabling this feature allows faster loading of the folders list.
+SnappyMail will then ask the status of each folder later in a queue.
+
+## LIST-STATUS
+
+## LITERAL+
+
+## METADATA
+
+## MOVE
+
+## NAMESPACE
+
+## PREVIEW
+
+## QRESYNC
+
+## SASL-IR
+
+## SORT
+
+## SPECIAL-USE
+
+## STATUS=SIZE
+
+## THREAD
+
+## UIDPLUS
+
+## UNSELECT
+
+## WITHIN
+
+
+# Currently not by SnappyMail
+
+## CATENATE
+
+## CHILDREN
+Returns the `\haschildren` or `\hasnochildren` flag on folders/mailboxes.
+This is handy to know if a certain folder/mailbox has children, but currently not used by because SnappyMail loads the complete mailbox hierarchy.
+
+## CONTEXT=SEARCH
+
+## ESEARCH
+Used by `\MailSo\ImapClient::MessageSimpleESearch()` to fill SnappyMail messages list
+
+## ESORT
+Used by `\MailSo\ImapClient::MessageSimpleESort()` to fill SnappyMail messages list
+
+## I18NLEVEL=1
+
+## ID
+Used by `\MailSo\ImapClient::ServerID()`
+
+## IDLE
+
+## IMAP4REV1
+
+## LOGIN-REFERRALS
+
+## MULTIAPPEND
+
+## NOTIFY
+
+## SAVEDATE
+
+## SEARCHRES
+
+## URL-PARTIAL
