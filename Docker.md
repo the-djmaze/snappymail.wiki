@@ -1,9 +1,11 @@
 ## Installation
 
 https://hub.docker.com/r/djmaze/snappymail/tags
+
 `docker pull djmaze/snappymail:latest`
 
 https://github.com/the-djmaze/snappymail/pkgs/container/snappymail
+
 `docker pull ghcr.io/the-djmaze/snappymail:latest`
 
 This version uses https://github.com/docker-mailserver/docker-mailserver
