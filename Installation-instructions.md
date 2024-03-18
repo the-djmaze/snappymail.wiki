@@ -264,15 +264,9 @@ server {
 		return 403;
 	}
 
-
-        location ~ ^/snappymail/v/.*/static/ {
-            allow all;
-        }
-
-        location ~ ^/(snappymail|data)/ {
+        location ~ ^/data/ {
             deny all;
         }
-
 
 	###
 	# The actual root location
