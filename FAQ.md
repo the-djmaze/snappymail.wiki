@@ -46,8 +46,9 @@ So the result is that i can only overwrite an existing release and wait a few ho
 Then Nextcloud updates to the signature and invalid becomes valid.<br>
 It would have been good if NextCloud allowed version numbers like '2.27.3.0' and '2.27.3.1' but it faulty sees them as "Unstable"
 
-# Gmail
-This currently only works with App Passwords, read: https://support.google.com/mail/answer/185833
+# 2FA
+Everyone loves it, so we support TOTP.
+Hardware keys are not supported yet, but with WebAuthn this could be possible.
 
 # OAuth2 / OAUTHBEARER
 This login mechanism is used by Gmail, Outlook and some others.
@@ -58,6 +59,13 @@ It is not fully supported by SnappyMail due to a few reasons:
 4. There's no guarantee that the login response contains a valid email address to use
 5. OpenID Connect (OIDC) is better, but not perfect yet.
 
-# 2FA
-Everyone loves it, so we support TOTP.
-Hardware keys are not supported yet, but with WebAuthn this could be possible.
+# Gmail
+This currently only works with App Passwords, read: https://support.google.com/mail/answer/185833
+
+v2.36.1 supports Gmail OAuth2 as extension:
+1. Go to https://console.cloud.google.com/apis/dashboard
+2. Create a project 
+![create](https://github.com/the-djmaze/snappymail/assets/3752035/696a12a2-88e7-4878-834d-409f9f5df5d6)
+3. Create OAuth credentials 
+![credentials](https://github.com/the-djmaze/snappymail/assets/3752035/bbf30618-fc0d-46b0-bb02-8f72bb65eb77)
+![credentials-clients](https://github.com/the-djmaze/snappymail/assets/3752035/604f214c-e53d-4bf3-97b3-f0824f35d5e0)
