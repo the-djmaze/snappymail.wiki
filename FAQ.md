@@ -69,3 +69,5 @@ v2.36.1 supports Gmail OAuth2 as extension:
 3. Create OAuth credentials 
  ![credentials](https://github.com/the-djmaze/snappymail/assets/3752035/bbf30618-fc0d-46b0-bb02-8f72bb65eb77)
  ![credentials-clients](https://github.com/the-djmaze/snappymail/assets/3752035/604f214c-e53d-4bf3-97b3-f0824f35d5e0)
+4. Setup the credentials in the SnappyMail extension
+ ![afbeelding](https://github.com/the-djmaze/snappymail/assets/3752035/292f7e27-2110-42d5-a4d0-9ab7a90c59fa)
