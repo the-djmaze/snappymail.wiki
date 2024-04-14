@@ -34,4 +34,9 @@ require_once '/path/to/snappymail_root/index.php';
 
 // returns bool
 \RainLoop\Api::LogoutCurrentLogginedUser();
+
+
+// Handle the HTTP request
+\RainLoop\Service::Handle();
+exit;
 ```
