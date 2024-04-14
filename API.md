@@ -21,9 +21,9 @@ require_once '/path/to/snappymail_root/index.php';
 // returns string or null
 \RainLoop\Api::CreateUserSsoHash(
 	string $sEmail,
-	#[\SensitiveParameter]
 	string $sPassword,
-	array $aAdditionalOptions = array(), bool $bUseTimeout = true
+	array $aAdditionalOptions = array(),
+	bool $bUseTimeout = true
 )
 
 // returns bool
