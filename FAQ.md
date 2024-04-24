@@ -60,9 +60,9 @@ It is not fully supported by SnappyMail due to a few reasons:
 5. OpenID Connect (OIDC) is better, but not perfect yet.
 
 # Gmail
-This currently only works with App Passwords, read: https://support.google.com/mail/answer/185833
+For App Passwords, read: https://support.google.com/mail/answer/185833
 
-v2.36.1 supports Gmail OAuth2 as extension:
+v2.36.1+ supports Gmail OAuth2 as extension:
 1. Go to https://console.cloud.google.com/apis/dashboard
 2. Create a project
  ![create](https://github.com/the-djmaze/snappymail/assets/3752035/696a12a2-88e7-4878-834d-409f9f5df5d6)
