@@ -1,6 +1,6 @@
 SnappyMail does support custom CSS themes.
 
-The place where the theme should be is `[root]/themes` where `[root]` is the root of your SnappyMail installation.
+The place where the theme should be is `[root]/themes` where `[root]` is the root of your SnappyMail installation (see below for Nextcloud).
 
 So if you have something like `/home/webmail/public_html/snappymail/v/0.0.0/`
 The custom themes should be in `/home/webmail/public_html/themes/`.
@@ -35,7 +35,18 @@ rm -rf /home/webmail/public_html/data/_data_/_default_/cache && apachectl reload
 ```
 
 # Nextcloud
-Read https://github.com/the-djmaze/snappymail/issues/875
+
+Place your custom theme at /var/www/html/themes/{YOUR_THEME}/snappymail/
+
+`snappymail` folder should contain
+
+    style.css
+    preview.png
+
+In the admin settings of snappymail, and in a user's `settings_local`, you can refer to this theme as `YOUR_THEME@custom`
+
+Read https://github.com/the-djmaze/snappymail/issues/875, https://github.com/the-djmaze/snappymail/pull/629#issuecomment-1752025230
+
 
 # Modify HTML templates
 This is not possible due to how templates are created and your theme will crash when there are modifications in the core.
