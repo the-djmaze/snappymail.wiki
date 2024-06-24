@@ -72,6 +72,9 @@ Like: comments, special-use and kolab folder type.
 ## NAMESPACE
 
 ## OBJECTID
+Is used to fetch the MAILBOXID of each folder/mailbox.
+Cyrus mail server has a [bug](https://github.com/the-djmaze/snappymail/issues/1640) that crashes with this capability.
+In this case disable the feature.
 
 ## PREVIEW
 
