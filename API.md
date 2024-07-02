@@ -1,5 +1,5 @@
 ```php
-<php
+<?php
 
 $_ENV['SNAPPYMAIL_INCLUDE_AS_API'] = true;
 require_once '/path/to/snappymail_root/index.php';
