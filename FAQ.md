@@ -44,7 +44,7 @@ Sometimes i upload a new version of the release due to "built release" mistakes.
 But apps.nextcloud.com doesn't allow me to do anything (remove, revoke, special version numbers, etc.).<br>
 So the result is that i can only overwrite an existing release and wait a few hours.<br>
 Then Nextcloud updates to the signature and invalid becomes valid.<br>
-It would have been good if NextCloud allowed version numbers like '2.27.3.0' and '2.27.3.1' but it faulty sees them as "Unstable"
+It would have been good if NextCloud allowed version numbers like '2.27.3.0' and '2.27.3.1' but it marks them as "Unstable"
 
 # 2FA
 Everyone loves it, so we support TOTP.
