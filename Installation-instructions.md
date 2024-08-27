@@ -156,7 +156,7 @@ Information is also available at https://github.com/the-djmaze/snappymail/issues
 https://www.cloudron.io/store/eu.snappymail.cloudronapp.html
 
 ## cPanel
-1. Download `snappymail-*-cpanel.tar.gz` from https://github.com/the-djmaze/snappymail/releases/latest
+1. Download `snappymail-*-cpanel.tar.gz` from https://github.com/the-djmaze/snappymail/releases/latest or https://snappymail.eu/repository/
 2. Extract file
 3. Upload the content to your server root (`/`)
 4. Open a webmail account from WHM and choose SnappyMail
