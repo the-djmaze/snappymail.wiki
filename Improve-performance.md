@@ -1,4 +1,4 @@
-If SnappyMail feels very slow or sluggish we need to find out why that is.
+If SnappyMail feels very slow or sluggish or shows no messages, we need to find out why that is.
 Using the full debug mode and analyzing the log, you may find the issue and probably a solution.
 
 # First turn on debugging and Login
