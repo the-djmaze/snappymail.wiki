@@ -105,6 +105,15 @@ When fetching the messages list SnappyMail can combine messages in a thread.
 This relies on the smart capabilities of the IMAP software.
 When it is slow, this speeds things up, but does disable the threaded view features.
 
+### Disable messages PREVIEW
+1. Go to Admin -> Domains -> "the domain"
+2. In the `Disable capabilities` section check `PREVIEW`
+3. Hit the save button at the bottom
+
+When fetching the messages list, SnappyMail can also fetch preview text of each message.
+When the IMAP software has no preview cached, it must analyze the message body and cache it.
+When disabled the IMAP software does not generate previews.
+
 ## Shorten messages list
 1. Go to Admin -> Domains -> "the domain"
 2. In the `Limits` section set `Messages` to an amount you prefer (say 1000)
