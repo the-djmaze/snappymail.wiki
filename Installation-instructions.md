@@ -70,7 +70,7 @@ Open the admin UI `https://example.com/?admin` to configure your mail server set
 
 First time login?
 1. Open `/?admin` so that it can create `admin_password.txt`
-2. Login with the user "admin" and the passphrase from the file `/var/www/webmail/data/_data_/_default_/admin_password.txt`.
+2. Login with the user "admin" and the passphrase from the file `data/_data_/_default_/admin_password.txt`.
 3. After login change the username and passphrase at `Admin => Security`
 
 If you have problems to call the admin UI, please try it in private mode of your browser. This way cookies and other cached data of previous installations are ignored.
