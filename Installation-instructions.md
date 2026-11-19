@@ -110,6 +110,8 @@ To upgrade the installation, you simply need to upload files from the new packag
 
 All the additional reconfiguration will be done by the product on next run.
 
+If you have plugins enabled, check for update: login to the Admin panel, then go to Extensions. If the "Update available" section is present, click the "download" icon to update your plugins.
+
 Then when everything works, you may remove any old version that resides in /snappymail/v/.
 
 # Migration/Upgrade from RainLoop
