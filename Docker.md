@@ -28,3 +28,4 @@ Currently not possible.
 Support for 32bit is not available.
 1. The JavaScript compiler does not support it.
 2. Mail UID can be above the 32bit range, which fails to open those messages.
+3. Mailboxes larger then 2 GiB have an invalid quota.
