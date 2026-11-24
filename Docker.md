@@ -23,3 +23,8 @@ Read more info at https://docs.docker.com/get-started/05_persisting_data/
 
 ## readonly configuration mount
 Currently not possible.
+
+## ia32 linux/386 build
+Support for 32bit is not available.
+1. The JavaScript compiler does not support it.
+2. Mail UID can be above the 32bit range, which fails to open those messages.
