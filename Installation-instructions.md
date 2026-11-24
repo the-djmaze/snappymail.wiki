@@ -162,7 +162,7 @@ Information is also available at https://github.com/the-djmaze/snappymail/issues
 
 ## Cloudron
 
-https://www.cloudron.io/store/eu.snappymail.cloudronapp.html
+https://www.cloudron.io/store/snappymail.html
 
 ## cPanel
 1. Download `snappymail-*-cpanel.tar.gz` from https://github.com/the-djmaze/snappymail/releases/latest or https://snappymail.eu/repository/
