@@ -193,7 +193,12 @@ Information how to install the Nextcloud App for Snappymail can be found here ht
 The app itself can also be found in the Nextcloud App Directory at https://apps.nextcloud.com/apps/snappymail .
 
 ## NixOS
+
 https://github.com/NixOS/nixpkgs/tree/master/pkgs/by-name/sn/snappymail
+
+## Portainer
+
+https://github.com/NotAFlightRisk/portainer-templates-extras/pull/133
 
 ## YunoHost
 
